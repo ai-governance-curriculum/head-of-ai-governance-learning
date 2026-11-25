@@ -220,7 +220,12 @@ and litigation-posture decisions.
 
 **What the peer owns.** Statutory-definition interpretation
 under time pressure — is the event a "serious incident" under
-EU AI Act Article 3(49) <!-- needs-research: verify Article 3(49) definition of "serious incident" in Regulation (EU) 2024/1689 -->; does it meet the state-statute definition of a covered incident (Colorado AI Act, NYC Local Law 144, California ADMT regulations where applicable); does the event trigger sector-regulator parallel obligation (SR 11-7 model-risk-management notice for a covered US bank, NAIC AI Model Bulletin obligation for a covered insurer, FDA MDR filing for an AI-enabled medical device). Litigation posture — is the incident likely to produce a claim, and how should evidence be preserved. Privilege posture — which parts of the incident-response workstream are prepared under GC direction with attorney work-product protection, which are prepared in ordinary course. GDPR Article 33 parallel-obligation coordination with the DPO where personal data is implicated. <!-- needs-research: verify GDPR Article 33 72-hour notification timeline to supervisory authority -->
+EU AI Act Article 3(49), which defines the term by reference to
+four harm categories (death or serious harm to health; serious
+and irreversible disruption of critical infrastructure;
+infringement of obligations under Union law intended to protect
+fundamental rights; serious harm to property or the
+environment); does it meet the state-statute definition of a covered incident (Colorado AI Act, NYC Local Law 144, California ADMT regulations where applicable); does the event trigger sector-regulator parallel obligation (SR 11-7 model-risk-management notice for a covered US bank, NAIC AI Model Bulletin obligation for a covered insurer, FDA MDR filing for an AI-enabled medical device). Litigation posture — is the incident likely to produce a claim, and how should evidence be preserved. Privilege posture — which parts of the incident-response workstream are prepared under GC direction with attorney work-product protection, which are prepared in ordinary course. GDPR Article 33 parallel-obligation coordination with the DPO where personal data is implicated (notification to the competent supervisory authority without undue delay and, where feasible, not later than 72 hours after the controller becomes aware of the breach, unless the breach is unlikely to result in a risk to natural persons' rights and freedoms).
 
 **What the head owns.** The head packages the regulatory-
 interpretation ask for GC — the specific article, the fact
@@ -327,8 +332,12 @@ Affairs with the head as substantive co-briefer where the
 matter warrants the head's presence.
 
 **Standing pre-incident agreement.** The Government Affairs
-coordination interface from [[mod-109-cross-enterprise-leadership]]
-chapter 08. <!-- needs-research: confirm mod-109 chapter 08 is the Government Affairs coordination pattern per that module's manifest --> The interface names the standing political-context briefing cadence,
+coordination pattern composes into the broader CxO coordination
+discipline in [[mod-109-cross-enterprise-leadership]] — where
+mod-109 does not carry a stand-alone Government Affairs chapter,
+the enterprise authors the equivalent interface as an extension
+of the General Counsel or Communications coordination patterns.
+The interface names the standing political-context briefing cadence,
 the pre-agreed protocol for parliamentary and minister's-office
 inquiries, and the escalation ladder when the political
 dimension outweighs the operational one.
@@ -386,10 +395,13 @@ the incident shape.
   implicates personal data — data-subject impact, data-
   processing outside the notified purpose, cross-border
   transfer under regulatory scrutiny. The DPO owns the GDPR
-  Article 33 supervisory-authority notification and the
-  Article 34 data-subject notification decision. <!-- needs-research: verify GDPR Article 33 and Article 34 notification obligations -->
-  The head coordinates on the AI-specific dimension of the
-  privacy breach.
+  Article 33 supervisory-authority notification (within 72 hours
+  of awareness where the breach is likely to risk rights and
+  freedoms) and the Article 34 communication to data subjects
+  (where the breach is likely to result in a high risk to data
+  subjects' rights and freedoms, subject to the exceptions in
+  Article 34(3)). The head coordinates on the AI-specific
+  dimension of the privacy breach.
 - **CRO (enterprise-risk-register update).** The Chief Risk
   Officer's enterprise risk register is updated for material
   incidents on a defined cadence. The head coordinates the
@@ -536,14 +548,26 @@ fiduciary posture on material risk and by the audit-committee's
 standing charge on internal control. Sector-specific
 requirements may layer specific legal obligations on top: for
 US banks the audit-committee notification of material MRM
-incidents composes into SR 11-7 governance <!-- needs-research: verify SR 11-7 audit committee reporting expectations for material MRM incidents -->; for
+incidents composes into SR 11-7 governance, under which senior
+management reports regularly to the board on significant model
+risk directly and through relevant committees, and internal
+audit findings on models are documented and reported to the
+board or its appropriately delegated agent; for
 US public companies the material-disclosure obligation under
 securities law may require SEC filing on the incident (Form 8-K
-Item 1.05 for cybersecurity incidents, with AI-specific
-interpretation still evolving <!-- needs-research: verify Form 8-K Item 1.05 scope and any SEC guidance on AI-specific material incidents -->);
-for regulated insurers the NAIC AI Model Bulletin composes into
+Item 1.05 for material cybersecurity incidents, filed generally
+within four business days of the materiality determination;
+Item 1.05 has already been used by at least one registrant to
+disclose an AI-triggered cybersecurity incident, and SEC
+interpretation of AI-specific material events is still
+developing);
+for regulated insurers in states that have adopted the NAIC AI
+Model Bulletin — approximately thirty US jurisdictions by late
+2026, with several more issuing variant guidance — the
+Bulletin's AI-system-risk-management expectations compose into
 the parent enterprise-risk-management framework's incident
-reporting <!-- needs-research: verify NAIC AI Model Bulletin incident-notification expectations -->.
+reporting as interpreted by the adopting state's insurance
+department.
 The head names the sector-specific legal layer explicitly in
 the pre-incident contract with the board so that the incident-
 time cadence is not confused for the legal-obligation timeline.
@@ -638,9 +662,13 @@ sponsorship discipline in
   interface for Surface 4; the **engagement-versus-legal-
   opinion boundary** in chapter 07 governs how the head
   answers regulator inquiries that follow the filing.
-- The **Government Affairs coordination pattern** in
-  [[mod-109-cross-enterprise-leadership]] chapter 08 <!-- needs-research: confirm chapter 08 is Government Affairs per the mod-109 manifest --> is
-  the parent interface for Surface 5.
+- The **Government Affairs coordination pattern** composes into
+  the broader CxO coordination catalogue in
+  [[mod-109-cross-enterprise-leadership]] (authored as an
+  extension of the General Counsel or Communications
+  coordination patterns where the module does not carry a
+  stand-alone Government Affairs chapter); it is the parent
+  interface for Surface 5.
 - The **board and audit-committee reporting** discipline in
   [[mod-103-board-and-audit-committee-reporting]] cluster 3 is
   the parent for Surface 6, specifically the incident-and-

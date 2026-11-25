@@ -53,11 +53,14 @@ debate that runs past the Article 73(3) two-day clock. The four
 peers in the decision have well-defined inputs:
 
 - **GC** owns the legal characterisation — does the event meet
-  Article 3(49); which paragraph of Article 73 applies; what
-  parallel breach-notification regimes are triggered.
-  <!-- needs-research: verify Article 3(49) as the definition
-  provision and the paragraph structure of Article 73 in
-  Regulation (EU) 2024/1689 -->
+  the "serious incident" definition in Article 3(49) of
+  Regulation (EU) 2024/1689; which timing band of Article 73
+  applies (general 15-day rule in Article 73(1), the
+  compressed 2-day band in Article 73(3) for widespread
+  infringement or serious irreversible disruption of critical
+  infrastructure, or the 10-day band for the death of a
+  person); what parallel breach-notification regimes are
+  triggered.
 - **The architect** owns the technical account — what the AI
   system did, what the evidence shows, what the reconstructed
   timeline says, what the current view of causal link is.
@@ -114,13 +117,14 @@ briefing and lets the classification decision drift.
 ### The GC's role in classification
 
 The classification decision is a legal characterisation before it
-is anything else. Article 3(49) defines a serious incident by
-reference to specific harm categories — death of a person or
-serious harm to health, serious and irreversible disruption of
-critical infrastructure, an infringement of Union law protecting
-fundamental rights, or serious harm to property or the environment.
-<!-- needs-research: verify the four Article 3(49) harm categories
-and their exact wording in Regulation (EU) 2024/1689 -->
+is anything else. Article 3(49) of Regulation (EU) 2024/1689 defines a "serious
+incident" as an incident or malfunctioning of an AI system that
+directly or indirectly leads to any of four outcomes: the death
+of a person or serious harm to a person's health; a serious and
+irreversible disruption of the management or operation of
+critical infrastructure; the infringement of obligations under
+Union law intended to protect fundamental rights; or serious
+harm to property or to the environment.
 Whether the event as reconstructed falls inside any of those
 categories is a question the head does not answer alone. GC owns
 that call.
@@ -210,11 +214,10 @@ not have consensus underneath them.
 
 ## The multi-Member-State routing decision
 
-Article 73 requires reporting to the market-surveillance
-authorities of the Member States where the incident occurred.
-<!-- needs-research: verify that Article 73(1) frames the recipient
-as the market-surveillance authorities of the Member States where
-the incident occurred, in Regulation (EU) 2024/1689 -->
+Article 73(1) of Regulation (EU) 2024/1689 requires providers
+of high-risk AI systems placed on the Union market to report
+serious incidents to the market-surveillance authorities of the
+Member States where the incident occurred.
 For an AI system deployed across the Union, that framing frequently
 produces more than one recipient. The head decides at incident
 time which national CAs are in scope and how the enterprise
@@ -247,11 +250,15 @@ it with GC. The Chapter VII coordination discipline covered in
 of who at each national CA the enterprise has an existing
 relationship with; the head uses that map to name the lead-NCA
 that is best positioned to hold the primary conversation without
-short-changing the others.
-<!-- needs-research: verify whether Chapter VII of Regulation
-(EU) 2024/1689 defines a lead-authority mechanism analogous to
-GDPR one-stop-shop, or whether coordination across national CAs
-is purely mutual-assistance under Article 74 or equivalent -->
+short-changing the others. Regulation (EU) 2024/1689 does not
+establish a GDPR-style one-stop-shop lead-authority mechanism;
+cross-border coordination between national market-surveillance
+authorities runs through the market-surveillance regime of
+Regulation (EU) 2019/1020 as applied by Article 74, including
+the joint-activities and mutual-assistance machinery that
+regime provides. The "lead-NCA" the head designates is therefore
+an internal single-point-of-contact convention, not a statutory
+delegation of recipient obligations.
 
 **Third, the EU AI Office interaction where a GPAI system is
 implicated.** Where the AI system in scope is a general-purpose AI

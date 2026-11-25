@@ -74,12 +74,10 @@ established. The Incident Command System (ICS) and the
 National Incident Management System (NIMS) — originating in
 US wildfire response, generalised into all-hazards emergency
 management, and inherited by enterprise cybersecurity through
-NIST SP 800-61 and the CISO's DFIR programme — assigns a
-single operational Incident Commander who owns the incident
-until it closes. <!-- needs-research: verify current NIST SP
-800-61 revision is Rev. 3 (2025) and that its incident
-command guidance is consistent with the ICS/NIMS lineage cited
-here --> That IC directs tactical actions, controls resource
+NIST SP 800-61 (most recently revised as Rev. 3 in April 2025,
+reframed as a CSF 2.0 Community Profile) and the CISO's DFIR
+programme — assigns a single operational Incident Commander
+who owns the incident until it closes. That IC directs tactical actions, controls resource
 allocation, decides containment posture, and speaks with a
 single voice to the bridge. Enterprise cybersecurity has
 adopted the same shape: when an incident opens, the CISO's
@@ -188,8 +186,7 @@ individuals and to the relevant equal-treatment or anti-
 discrimination regulator*. The SOC has no framing for this;
 the CISO's function is not shaped for equal-treatment law or
 for population-scale redress. The head composes with the head
-of HR (for HR-in-AI incidents; see [[mod-109-cross-enterprise-leadership]] chapter 07 <!-- needs-research: verify
-mod-109 chapter number for CHRO coordination is 07 -->), the
+of HR (for HR-in-AI incidents; see [[mod-109-cross-enterprise-leadership]] chapter 08), the
 head of legal (for statutory interpretation), and the head of
 compliance (for regulator notification).
 
@@ -197,11 +194,10 @@ compliance (for regulator notification).
 
 A production generative-AI system has been the target of a
 prompt-injection attack — the MITRE ATLAS AML.T0051 (LLM
-Prompt Injection) family, adjacent to OWASP LLM Top 10 LLM01
-(Prompt Injection). <!-- needs-research: verify ATLAS
-technique ID AML.T0051 for "LLM Prompt Injection" and OWASP
-LLM Top 10 v2 (2025) LLM01 category remains "Prompt
-Injection" --> The attack has succeeded to the point of
+Prompt Injection) family (with Direct, Indirect, and Triggered
+sub-techniques under AML.T0051.000-.002), adjacent to OWASP
+Top 10 for LLM Applications 2025 LLM01 (Prompt Injection, which
+remains the top-ranked category). The attack has succeeded to the point of
 producing an outcome outside the sanctioned behaviour surface
 — tool-call misuse, sensitive-data disclosure, downstream
 account or transaction impact, or a public-facing output that
@@ -228,10 +224,11 @@ against a production model — either weight-extraction
 model parameters within useful tolerance) or capability-
 extraction (sufficient queries to reconstruct a distilled
 model that approximates the production model's behaviour on
-the adversary's target task). ATLAS technique family AML.T0044
-and AML.T0048-adjacent. <!-- needs-research: verify current
-ATLAS technique IDs for weight-extraction and capability-
-extraction / model-stealing families -->
+the adversary's target task). In the ATLAS matrix this
+maps most directly to AML.T0024 (Exfiltration via AI Inference
+API, whose sub-techniques include model extraction) and to
+AML.T0044 (Full AI Model Access) once the adversary has a
+white-box copy.
 
 The leadership-substantive question the head answers: *what
 is the exposure on the AI-IP side, what is the containment
@@ -289,10 +286,10 @@ question composes into the enterprise's business-continuity
 discipline, but the AI-specific composition (which fallback
 model, at what cost, at what quality delta, with what
 evaluation before we route production traffic to it) is the
-head's substantive call. See [[mod-109-cross-enterprise-leadership]] chapter 03 <!-- needs-research: verify
-mod-109 chapter number for the CFO / procurement / supply-
-chain adjacency where AI vendor concentration is treated -->
-for the parent third-party-risk framing.
+head's substantive call. See [[mod-109-cross-enterprise-leadership]] chapter 04 (CRO coordination, where
+AI-third-party concentration appetite for foundation-model
+providers is treated as a sub-clause of the CRO's third-party
+concentration appetite) for the parent third-party-risk framing.
 
 ### Class 7 — Dataset compromise
 
@@ -317,9 +314,8 @@ compromised RAG corpus), what is the AI-side remediation
 replace), and what is the disclosure obligation if any of the
 affected models are downstream of a regulator's
 authorisation*. See [[mod-102-running-the-program]] chapter
-06 <!-- needs-research: verify mod-102 chapter number for
-supply-chain / dataset provenance discipline --> for the
-parent dataset-provenance discipline this composes into.
+07 for the parent dataset-provenance discipline this composes
+into.
 
 ### Class 8 — Judge / evaluator corruption
 
@@ -342,10 +338,9 @@ sets, a human-labelled sample re-scoring, a full re-
 evaluation of the affected systems*. This is the class that
 most invalidates the enterprise's own incident-time evidence
 base; the head's discipline here is to trust nothing the
-compromised evaluator produced. See
-[[mod-102-running-the-program]] chapter 08 <!-- needs-research: verify mod-102 chapter number for the
-evaluation discipline --> for the parent evaluation-integrity
-framing.
+compromised evaluator produced. The parent evaluation-integrity
+framing composes with the AIMS operating calendar and AI system
+inventory disciplines in [[mod-102-running-the-program]].
 
 The eight classes are not exhaustive and they overlap. A
 prompt-injection compromise (class 3) can trigger downstream
@@ -479,12 +474,14 @@ sit on the head's incident-time checklist:
 - **Article 73 (EU AI Act) serious-incident filing.** Whether
   the incident meets the "serious incident" definition and
   triggers the reporting obligation to the market-surveillance
-  authorities of the affected Member States. <!-- needs-research: verify the exact "serious incident"
-  definition and reporting recipient framing in Article 73(1)
-  of Regulation (EU) 2024/1689, and the 15-day / 10-day /
-  2-day timing bands for different serious-incident
-  categories --> Chapter 03 of this module governs the
-  filing.
+  authorities of the Member States where the serious incident
+  occurred, under Article 73(1) of Regulation (EU) 2024/1689.
+  The outer timing band is 15 days after the provider (or
+  deployer) becomes aware of the incident, compressed to 10 days
+  where the event involves the death of a person and to 2 days
+  in the case of a widespread infringement or a serious
+  incident involving serious irreversible disruption of critical
+  infrastructure. Chapter 03 of this module governs the filing.
 - **US federal / state / sector serious-incident
   notifications.** Whether the incident triggers any of the
   disclosure map from chapter 04 (Colorado AI Act
@@ -492,11 +489,16 @@ sit on the head's incident-time checklist:
   HHS OCR HIPAA breach notification where AI-triggered PHI
   exposure applies, FDA MDR for AI-enabled medical devices,
   EEOC / DOL for AI-in-HR, CPPA data-breach adjacencies).
-  <!-- needs-research: verify current effective dates and
-  scope of the Colorado AI Act (SB24-205) notification
-  provisions, current NAIC AI-bulletin state adoption status,
-  and the FDA's current AI/ML SaMD MDR reporting framework
-  -->
+  These state and sector regimes evolve quickly — the Colorado
+  AI Act's effective date and substantive provisions were
+  revised multiple times before coming into force; the NAIC AI
+  Model Bulletin has been adopted by roughly thirty US
+  jurisdictions with others issuing variant guidance; and the
+  FDA continues to apply its general medical-device reporting
+  (MDR) regime to AI/ML-enabled devices while separate AI/ML
+  SaMD-specific reporting guidance is still being developed. The
+  head keeps the regime map current under
+  [[mod-105-regulatory-change-management]].
 - **Board / audit-committee notification.** Whether the
   incident triggers the notification threshold established
   under [[mod-103-board-and-audit-committee-reporting]]
@@ -507,9 +509,7 @@ sit on the head's incident-time checklist:
   proactive public-communication decision (not a legal
   requirement, but a public-trust posture from
   [[mod-106-external-positioning-and-voluntary-codes]]
-  chapter 03 <!-- needs-research: verify mod-106 chapter
-  number for public-trust posture --> that the head has pre-
-  established with the CCO).
+  chapter 03 that the head has pre-established with the CCO).
 
 Each trigger has an owner. The head signs the Article 73
 filing (per [[mod-104-regulator-engagement]] chapter 02
@@ -533,8 +533,7 @@ we share the lesson with the sector via Partnership on AI,
 Frontier Model Forum, MLCommons AI Safety, or an AI-scope
 ISAC-equivalent, per
 [[mod-106-external-positioning-and-voluntary-codes]] chapter
-02 <!-- needs-research: verify mod-106 chapter number for
-sector-share and standards-body participation portfolio -->).
+02).
 The commissioning happens at incident-time — the head sets it
 in motion before leaving the bridge — even though the work
 runs for days or weeks. Chapter 05 of this module governs the
@@ -697,9 +696,8 @@ to the on-call executive rota. The delegate criteria are:
   serious-incident notification, board-visible incident
   note, joint public statement — the delegate has a pre-
   nominated signature authority per
-  [[mod-104-regulator-engagement]] chapter 02 <!-- needs-research: verify mod-104 chapter number for pre-
-  nominated signature-delegate discipline --> on pre-
-  nominated signature delegates. The signature authority is
+  [[mod-104-regulator-engagement]] chapter 02 on pre-nominated
+  signature delegates. The signature authority is
   narrow — it is scoped to the incident, and it is time-
   bound to the head's actual unavailability — but it exists,
   pre-authorised, before the incident opens.
@@ -744,9 +742,8 @@ fills the vacuum badly.
   nomination as visible enterprise artefacts, ratified in
   the audit committee's line of sight.
 - The **AIMS inventory** and **AI risk register** from
-  [[mod-102-running-the-program]] chapters 03 and 06
-  <!-- needs-research: verify mod-102 chapter numbers for AI
-  risk register and AIMS inventory --> are the reference
+  [[mod-102-running-the-program]] chapters 03 and 06 are the
+  reference
   artefacts the head consults at incident-time to bound
   blast radius and to identify affected systems.
 - The **board / audit-committee incident-and-near-miss
