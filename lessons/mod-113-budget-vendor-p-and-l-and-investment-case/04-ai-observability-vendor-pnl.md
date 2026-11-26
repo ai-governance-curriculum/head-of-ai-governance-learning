@@ -54,25 +54,45 @@ read.
 
 **Fiddler AI.** Enterprise ML observability, monitoring, and
 explainability platform positioned toward the production-AI
-observability surface for classical ML and, increasingly, for
-LLM/GenAI applications.
-<!-- needs-research: verify Fiddler's current product scope, LLM/GenAI-observability feature set, and enterprise-tier positioning against the vendor's own public materials at the time of authoring the P&L. -->
+observability surface for classical ML, LLM/GenAI, and agentic
+applications, with evaluations, policy enforcement, and
+governance adjacencies. CrowdStrike announced its definitive
+agreement to acquire Fiddler on 3 November 2026; Fiddler will
+be absorbed into the Falcon platform as "Falcon Observe"
+in Q4 FY27. The head reads Fiddler's category position in
+light of that transition — the acquirer's security-platform
+orientation will shape the roadmap.
 
 **Arthur AI.** Model observability and monitoring, historically
 anchored in classical-ML performance and fairness monitoring
-and expanding into LLM/GenAI observability with a distinct
-LLM-focused product surface.
-<!-- needs-research: verify Arthur AI's current product portfolio boundary between classical-ML monitoring and its LLM/GenAI-monitoring offering; check current positioning statement and pricing metric. -->
+and now spanning three layers — observability across tabular,
+NLP, CV and LLM models; an LLM firewall product (Arthur
+Shield) with usage-based pricing for production workloads;
+and governance tooling. The head reads the split between the
+monitoring platform and Arthur Shield before scoping the
+P&L — Shield carries separate commercial terms.
 
-**WhyLabs.** Data-and-ML observability with a strong open-source
-heritage — the WhyLogs open-source library — and a managed
-platform tier for enterprise deployments.
-<!-- needs-research: verify WhyLabs' current OSS-vs-managed-tier boundary, the specific capabilities gated to the managed platform, and the pricing metric for the managed tier. -->
+**WhyLabs.** Data-and-ML observability historically paired with
+the WhyLogs open-source library. WhyLabs was acquired by Apple
+in January 2025 and the commercial managed-platform tier has
+been discontinued; the full platform (AI Control Center), the
+whylogs library, and LangKit have been released as open
+source under Apache 2.0. The head treats WhyLabs as an
+open-source-only option now — any "managed WhyLabs" P&L the
+enterprise ran previously is a sunk line, and the
+continuity question is whether the open-source stack
+carries the KRI-feeding workload or whether the enterprise
+replaces it.
 
 **Evidently.** Open-source-first ML and LLM evaluation and
-monitoring, with an enterprise tier that layers managed
-capabilities on top of the open-source library.
-<!-- needs-research: verify Evidently's current OSS-vs-enterprise-tier boundary and the specific enterprise-only features relevant to KRI-feeding use cases. -->
+monitoring (drift detection, performance evaluation, HTML
+reports, and self-hosted dashboards under Apache 2.0), paired
+with Evidently Cloud and an Evidently Enterprise self-hosted
+tier that layers RBAC, SAML SSO, unlimited snapshots/projects,
+and dedicated SLA support on top of the open-source library.
+Enterprise pricing is sales-quoted rather than published,
+so the head gets the number via direct engagement with the
+vendor.
 
 The head reads these four as the named category. The vendor set
 is not exhaustive — the category is fluid, entrants and
@@ -87,22 +107,32 @@ adjacent categories overlap enough that the head cannot make a
 consolidation decision without reading them.
 
 **Hyperscaler-native observability.** Amazon SageMaker Model
-Monitor, Azure Machine Learning monitoring, Google Vertex AI
-monitoring. Enterprises deep in one hyperscaler often have
-first-party monitoring available at incremental cost against
-the hyperscaler contract; the head reads this as a genuine
-option, not as a substitute-for-the-specialist decision made
-implicitly.
-<!-- needs-research: verify current feature scope of Amazon SageMaker Model Monitor, Azure ML monitoring, and Google Vertex AI monitoring; confirm feature-parity gaps and any LLM-observability positioning inside the hyperscaler-native offerings. -->
+Monitor (in maintenance for new customers from July 2026
+per AWS's own lifecycle notice), Azure Machine Learning
+monitoring (paired with Azure AI Evaluation and Azure
+OpenAI telemetry for foundation-model deployments), and
+Google's Model Monitoring on Agent Platform (renamed from
+Vertex AI Model Monitoring in April 2026). Enterprises deep
+in one hyperscaler often have first-party monitoring
+available at incremental cost against the hyperscaler
+contract; the head reads this as a genuine option, not as a
+substitute-for-the-specialist decision made implicitly, and
+reads each hyperscaler's current lifecycle and renaming
+notices because the shape changes on a quarterly cadence.
 
 **MLOps-platform-native monitoring.** Databricks Lakehouse
-Monitoring, Weights & Biases, Neptune, Comet, MLflow enterprise
-distributions. Where the enterprise has already selected an
-MLOps platform, that platform typically ships a monitoring
-surface — sometimes competitive with the specialist vendors,
-sometimes materially thinner; the head reads the specific
-platform's current scope before assuming coverage.
-<!-- needs-research: verify current monitoring capabilities inside Databricks, Weights & Biases, Neptune, Comet, and MLflow enterprise distributions; note any gaps against typical enterprise KRI-feeding requirements. -->
+Monitoring (which now extends to LLM monitoring alongside
+its native Delta-table statistical profiling and Model
+Serving payload logs), Weights & Biases, Neptune, Comet, and
+MLflow enterprise distributions (MLflow 3.0 has explicitly
+merged MLOps and LLMOps scope). Where the enterprise has
+already selected an MLOps platform, that platform typically
+ships a monitoring surface — sometimes competitive with the
+specialist vendors, sometimes materially thinner; the head
+reads the specific platform's current scope before assuming
+coverage, and notes that the MLOps/LLMOps convergence is
+compressing the gap vs. the specialist vendors on a
+release-by-release basis.
 
 **The LLM-evaluation overlay.** Arize AI, LangSmith, Braintrust,
 HumanLoop, Confident-AI, Patronus AI, and adjacent. These

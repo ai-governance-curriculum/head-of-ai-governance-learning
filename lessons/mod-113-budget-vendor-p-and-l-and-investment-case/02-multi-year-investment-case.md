@@ -342,8 +342,13 @@ The incident-preparedness case composes:
   that would exhaust in the first day of a material incident
   is worse than no reserve, because it invites the enterprise
   to treat the reserve as sufficient and delay the CFO
-  conversation until it is materially too late.
-  <!-- needs-research: verify typical contingency-reserve sizing bands at peer institutions and by sector, e.g. via ISF, EY / Deloitte AI-risk survey publications, or the ISACA / IIA AI-governance publications -->
+  conversation until it is materially too late. Peer-
+  institution sizing bands for AI-specific contingency
+  reserves are not reliably published in primary form; the
+  head sizes the reserve against the enterprise's CRO
+  operational-risk loss experience and against the scope of
+  the plausible-incident scenarios rehearsed in the tabletop
+  programme.
 - **Incident-response retainer.** A standing engagement with an
   external digital-forensics-and-incident-response (DFIR) firm
   with AI-incident specialism, or with a specialist AI-
@@ -527,8 +532,13 @@ sector, scale, risk profile, and current maturity level all
 mean the peer envelope is a range rather than a benchmark; (b)
 do not cite peer data the head cannot substantiate — if the
 CFO's team asks for the source and the head cannot produce
-it, the case suffers materially.
-<!-- needs-research: verify typical peer-benchmark envelope sources for AI-governance budget across ISF, IAPP AI Governance Center, Gartner AI TRiSM MQ, and sector regulators' published surveys -->
+it, the case suffers materially. Peer envelopes are
+typically assembled from a mixture of industry-body
+exchanges (ISF, IAPP, and sector working groups), analyst-
+house category coverage, and direct peer conversations
+rather than from a single definitive public survey; the
+head cites whichever source actually underwrites the number
+in the case.
 
 **Incident-precedent framing.** Where a public incident in the
 sector maps to a specific investment — the case for red-team-

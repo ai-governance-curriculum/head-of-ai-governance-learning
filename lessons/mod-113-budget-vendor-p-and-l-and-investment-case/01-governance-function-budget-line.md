@@ -149,8 +149,10 @@ The headcount line-items themselves:
 - **Salaries** — base compensation for each role on the plan.
   The head does not invent salary bands; the head consumes
   the enterprise's own compensation-band structure and works
-  with HR / total-rewards on the specific bands for each role.
-  <!-- needs-research: verify current enterprise band structure and market benchmarks for ai-governance-analyst L15, ai-risk-engineer L25, ai-evaluation-engineer L35, senior-ai-governance-architect L50, head-of-ai-governance L60 against the enterprise's compensation-benchmarking provider (Radford, Mercer, Willis Towers Watson, or equivalent) -->
+  with HR / total-rewards on the specific bands for each role,
+  which HR will have anchored to whichever external
+  benchmarking provider the enterprise uses (Radford, Mercer,
+  Willis Towers Watson, or equivalent).
 - **Employer taxes and benefits** — the loaded-cost multiplier
   applied to base salary. The specific multiplier varies by
   jurisdiction and by the enterprise's benefit structure; the
@@ -169,8 +171,10 @@ The headcount line-items themselves:
 - **Backfill reserve** — a specific line for the departure the
   head cannot predict but can model. Attrition in the function
   is not zero, and the head models an expected-attrition
-  backfill reserve for the year rather than absorbing the
-  cost inside a rolling requisition process. <!-- needs-research: verify appropriate backfill-reserve percentage for governance/risk functions against enterprise HR analytics on functional attrition rates -->
+  backfill reserve for the year — sized against the enterprise
+  HR team's own attrition analytics for comparable
+  governance/risk functions — rather than absorbing the
+  cost inside a rolling requisition process.
 
 The head reads the headcount line against the level ladder the
 function is built on — the level-15 `ai-governance-analyst`, the
@@ -311,7 +315,11 @@ component shape.
   audit fee. The head models the three-year cycle explicitly
   so the model's year-1 / year-2 / year-3 columns carry the
   correct fee shape for whichever cycle year the enterprise
-  is in. <!-- needs-research: verify current ISO/IEC 42001 CB fee ranges (initial certification, annual surveillance, three-year re-certification) against a specific accredited CB's published fee schedule (BSI, PECB, TÜV, DNV, DEKRA) -->
+  is in. Accredited CBs do not publish standard rate cards
+  for 42001; fees are quoted against audit-day counts that
+  depend on scope and organisation size, and the head gets
+  the number via a direct RFP to the shortlisted CBs rather
+  than from a market benchmark.
 - **ForHumanity IAAIS audit fees** — where the enterprise
   carries an Independent Audit of AI Systems engagement. The
   fee shape depends on scope; the head models the fee against
@@ -360,11 +368,25 @@ year-1 versus year-2 cost profile.
 Under IFRS, IAS 38 governs the treatment of internally-
 developed intangible assets and IFRS 16 governs the treatment
 of certain SaaS arrangements that carry an in-substance lease
-component. <!-- needs-research: verify current IFRS treatment of SaaS platform implementation costs under IAS 38 vs IFRS 16, and specifically whether GRC-for-AI platform implementation costs qualify for capitalisation as internally-generated intangible assets or must be expensed as SaaS service costs, against the IFRS Interpretations Committee's April 2021 agenda decision on configuration and customisation costs in a cloud computing arrangement -->
+component. The IFRS Interpretations Committee's April 2021
+agenda decision on configuration and customisation costs in
+a cloud computing arrangement is the controlling guidance:
+where the customer does not obtain control of the customised
+code, configuration and customisation costs are generally
+expensed as the service is received rather than capitalised
+as a separate intangible asset, unless the recognition
+criteria in paragraphs 68–70 of IAS 38 are met
+([IFRIC agenda decision, April 2021](https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/agenda-decision-compilations/compilation-agenda-decisions-vol-4-2020-2021.pdf)).
 
-Under US GAAP, ASC 350-40 governs the treatment of
-internal-use software including capitalisable implementation
-costs for cloud-computing arrangements. <!-- needs-research: verify current US GAAP ASC 350-40 treatment of capitalisable implementation costs for hosted-arrangement (SaaS) software, and specifically the phases (preliminary, application development, post-implementation) that qualify for capitalisation vs the phases that must be expensed -->
+Under US GAAP, ASC 350-40 (as amended by ASU 2018-15)
+governs the treatment of internal-use software including
+capitalisable implementation costs for hosted-arrangement
+(SaaS) software. Costs in the preliminary-project and
+post-implementation phases are expensed; qualifying costs
+incurred in the application-development phase (configuration,
+integration, and directly-related internal payroll) are
+capitalised and amortised over the term of the hosting
+arrangement.
 
 The head's role in the tooling-depreciation line is not to
 author the accounting policy; the CFO's finance team does that
@@ -466,7 +488,12 @@ incident declaration — an authorisation the CFO reads as
 absence-of-planning even where the incident itself is a
 genuine surprise.
 
-<!-- needs-research: verify appropriate incident-response reserve sizing against comparable-function benchmarks; the sizing depends on the enterprise's AI portfolio breadth, incident-history baseline, and audit-committee risk appetite; possible reference sources include the Ponemon Institute's Cost of a Data Breach report (adjusted for AI-specific incident types), the enterprise's own historical cyber-incident cost data, and the CRO's operational-risk-loss database -->
+The appropriate reserve sizing is enterprise-specific —
+AI portfolio breadth, incident-history baseline, and audit-
+committee risk appetite all shape it — and the head sizes
+the reserve against the enterprise's own historical cyber-
+incident cost data and the CRO's operational-risk-loss
+database, rather than against an external benchmark.
 
 ## External-benchmarking and community-leadership
 

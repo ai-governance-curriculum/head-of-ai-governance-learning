@@ -18,7 +18,18 @@ in response to a separate point need is a head who is bleeding
 budget on category duplication that nobody has ever taken the
 consolidation decision against.
 
-<!-- needs-research: verify the current shape of the GRC-for-AI category — the founding, funding, and category-consolidation activity across Credo AI, Holistic AI, ModelOp, Monitaur, ServiceNow AI Control Tower, IBM watsonx.governance, Fairly AI, Enzai, Trustible, Verify AI, and adjacent vendors — before citing the "emerging and consolidating at once" claim at CFO or audit-committee depth. -->
+The analyst-house signal on this is current — Gartner
+published its inaugural Magic Quadrant for AI Governance
+Platforms in June 2026, and IDC published the first
+MarketScape on Unified AI Governance Platforms at the end
+of 2025 — both of which name a field that spans AI-native
+vendors (Credo AI, Holistic AI, ModelOp, Monitaur, Trustible,
+and peers) and enterprise incumbents (ServiceNow AI Control
+Tower, IBM watsonx.governance). The head verifies the
+current shape of the category against the current analyst
+publications and the head's own vendor-briefing engagement
+before citing the "emerging and consolidating at once"
+framing at CFO or audit-committee depth.
 
 This chapter carries the *P&L* discipline underneath the
 CxO-scope vendor *relationship* discipline authored in
@@ -64,7 +75,13 @@ the category map — a one-page (or few-page) view of the
 GRC-for-AI vendor landscape as the head reads it, refreshed
 annually.
 
-<!-- needs-research: verify the current category-and-positioning landscape across Credo AI, Holistic AI, ModelOp, Monitaur, ServiceNow AI Control Tower, IBM watsonx.governance, Fairly AI, Enzai, Trustible, Verify AI, and adjacent vendors before citing the map at CxO or audit-committee depth. Vendor positioning shifts on a quarterly-to-annual basis; the "as-of" date on the map matters. -->
+Positioning across the named vendors shifts materially on
+a quarterly-to-annual basis — Fairly AI, for example,
+rebranded to Asenion in 2026 — and the "as of" date on the
+head's map is load-bearing. The head verifies current
+positioning against the current analyst publications and
+each vendor's own public materials before citing the map
+at CxO or audit-committee depth.
 
 The head does not treat the map as static. Vendors reposition,
 acquisitions happen, new entrants launch, incumbents deprecate
@@ -88,8 +105,15 @@ core platform serves broader enterprise GRC, IT-service
 management, or risk-management purposes, and who have extended
 the platform with AI-specific modules or overlays. Examples in
 public material at time of writing include ServiceNow AI Control
-Tower and IBM watsonx.governance.
-<!-- needs-research: verify that ServiceNow AI Control Tower and IBM watsonx.governance are the most representative examples of the "enterprise GRC platform with AI overlay" grouping at the point the head cites the map; verify current product naming, current module structure, and current positioning versus AI-native vendors. -->
+Tower (a discover / observe / govern / secure / measure
+substrate that sits across the Now Platform) and IBM
+watsonx.governance (a lifecycle-governance, risk-management,
+and compliance substrate on IBM Cloud and hybrid
+deployments). Both were positioned as Leaders in the
+inaugural Gartner Magic Quadrant for AI Governance
+Platforms (June 2026). Product naming and module structure
+shift on each major release; the head verifies against the
+vendors' own current public materials before citing.
 These fit the P&L of an enterprise that already runs the
 underlying platform for wider GRC, IT-service management, or
 model risk purposes; the marginal cost of adding the AI-specific
@@ -104,7 +128,11 @@ evidence store, the AIA / DPIA / conformity-assessment workflow,
 the metric-production pipeline. Examples in public material at
 time of writing include Credo AI, Holistic AI, ModelOp,
 Monitaur, Fairly AI, Trustible, Verify AI, and Enzai.
-<!-- needs-research: verify that this AI-native grouping is the most defensible characterisation for each named vendor; several of these vendors position themselves distinctly (governance-of-record, model-risk overlay, assurance overlay, compliance-workflow overlay), and the head's map should distinguish rather than lump. -->
+Within the AI-native grouping the vendors position
+themselves distinctly — governance-of-record, model-risk
+overlay, assurance overlay, compliance-workflow overlay —
+and the head's map distinguishes these sub-shapes rather
+than lumping them.
 These fit the P&L of an enterprise whose AI-governance function
 is standing up as a distinct programme, or whose existing
 enterprise GRC platform does not carry the AI-specific
@@ -119,7 +147,11 @@ platforms extending into governance workflow. These are not
 themselves in the GRC-for-AI-as-system-of-record category, but
 their movement into the category matters for the head's
 consolidation-or-expansion decision.
-<!-- needs-research: verify which adjacent-category vendors currently push into GRC-for-AI from the model-risk, observability, and runtime-security directions, and how their positioning has evolved over the last 12–24 months. -->
+The specific adjacent-category vendors pushing into
+GRC-for-AI from each direction, and the pace of that push,
+shift over 12–24-month windows; the head refreshes the
+adjacent-category view against current analyst coverage and
+peer-network reads rather than against a fixed list.
 
 ### The map is honest about its limits
 
@@ -174,8 +206,10 @@ Trade-offs:
 The head runs 2–3 vendors covering distinct scopes — one for
 AIMS documentation and evidence store, another for model-risk
 or assurance overlay, a third (where justified) for a specific
-sub-category the core platforms do not cover well.
-<!-- needs-research: verify whether current AI-native platforms genuinely have differentiated sub-category depth that supports best-of-breed splits, or whether the split is more legacy than substantive. Category is consolidating. -->
+sub-category the core platforms do not cover well. As the
+category consolidates, the head is honest about whether
+genuine sub-category depth still justifies the split or
+whether the split has become more legacy than substantive.
 
 Trade-offs:
 
@@ -193,8 +227,11 @@ Trade-offs:
 
 ### Hybrid — core platform plus narrow-scope specialty
 
-A common shape in enterprises with an existing IT-GRC incumbent.
-<!-- needs-research: verify that "existing IT-GRC incumbent plus AI-native overlay" is genuinely the modal enterprise shape at the point the chapter is cited; the pattern is shifting as enterprise incumbents build out native AI modules. -->
+A common shape in enterprises with an existing IT-GRC
+incumbent, though the pattern is shifting as the enterprise
+incumbents build out their own native AI modules — the
+head reads the current state of incumbent AI coverage
+before assuming the overlay is still needed.
 The core platform runs the IT-GRC substrate and carries the AI
 overlay for as much of the AIMS workflow as the overlay's depth
 supports; a narrow-scope AI-native platform handles the AIMS
@@ -267,8 +304,10 @@ The contract's own financial shape — annual licence position
 and trajectory over the term (fixed, indexed, tiered); tier
 position and what would move the enterprise up or down;
 growth escalators over the term (annual uplift, usage-based
-expansion, seat-count growth clauses);
-<!-- needs-research: verify current escalator ranges in publicly-disclosed AI-governance vendor contracts before citing an escalator norm; do not fabricate percentage figures. -->
+expansion, seat-count growth clauses) — the head captures
+the actual contracted escalator shape rather than a market
+"norm," as AI-governance vendor contracts are not publicly
+disclosed and the range is wide;
 and the professional-services envelope (hours, rate, cap or
 open, and what triggers professional-services drawdown versus
 support-covered work).
@@ -464,8 +503,11 @@ substantive shape of the deal:
   the enterprise's operation.
 - **Uptime commitments.** The specific uptime number, the
   measurement method, the exclusions, the credit schedule for
-  slippage.
-  <!-- needs-research: do not cite a specific uptime commitment norm across AI-governance vendor contracts without verifying against current contract templates; the range is wide. -->
+  slippage. The head negotiates against the specific number
+  in the vendor's paper rather than against a cited market
+  norm — the range across AI-governance vendor contracts is
+  wide, and the enterprise's own operating need drives the
+  floor.
 - **Roadmap commitments.** Where a roadmap item is material to
   the enterprise's operating shape over the term, whether the
   contract carries a commitment against the item and what the
@@ -648,9 +690,14 @@ changed executive team.
 
 ### Analyst-house reads
 
-The head reads the analyst-house category reads — Gartner,
-Forrester, IDC — with critical distance.
-<!-- needs-research: verify the current analyst-house category naming for AI governance (e.g., specific Gartner Magic Quadrant or Emerging Technology naming, Forrester Wave naming, IDC MarketScape naming) and the current published quadrant/wave state before citing to the CFO or CAIO. Analyst-house category structures for AI governance are still evolving. -->
+The head reads the analyst-house category reads — Gartner's
+Magic Quadrant for AI Governance Platforms (inaugural, June
+2026), the IDC MarketScape for Worldwide Unified AI
+Governance Platforms (2025–2026), and the related Forrester
+coverage — with critical distance. Analyst-house category
+structures for AI governance are still evolving, so the
+head verifies the current publication state before citing
+to the CFO or CAIO.
 The analyst position is one input, not the deciding one. The
 methodology weights criteria (customer size, revenue,
 geographic reach) that may not align to the enterprise's own
@@ -712,8 +759,14 @@ chapter 06.
 
 **The analyst-house-driven selection.** The head has selected
 based on the current Gartner Magic Quadrant / Forrester Wave
-position without substantive first-hand evaluation.
-<!-- needs-research: verify current analyst-house AI-governance category structures and their current leader/challenger/visionary/niche-player placements before citing specific quadrant positions; the placements shift materially between publications. -->
+position without substantive first-hand evaluation. The
+specific leader / challenger / visionary / niche-player
+placements shift materially between publications — the
+Gartner MQ for AI Governance Platforms is on its first
+publication cycle as of June 2026 — so citing a specific
+quadrant position without the "as of" date and without the
+head's own evaluation underneath is a weaker signal than
+the head typically assumes.
 The enterprise inherits the analyst's shape — the criteria the
 analyst weighted, the vendors the analyst covered, the biases
 the analyst's methodology carries — rather than the enterprise's
