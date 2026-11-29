@@ -269,11 +269,12 @@ head confirms with GC whether the specific event triggers a
 GPAI-specific serious-incident obligation and, if so, whether the
 notification runs through the national CA or directly to the AI
 Office.
-<!-- needs-research: verify the specific mechanism by which GPAI
-serious-incident obligations under Chapter V of Regulation (EU)
-2024/1689 route to the EU AI Office — whether via the national
-CA under Article 73 with AI Office notification, or via a distinct
-direct-notification path, and the exact article reference -->
+For providers of GPAI models with systemic risk, Article 55(1)(c)
+of Regulation (EU) 2024/1689 routes the GPAI serious-incident
+report directly to the AI Office, with parallel notification to
+national competent authorities "as appropriate" — a distinct path
+from the Article 73 regime for high-risk AI systems, which runs
+through Member States' market-surveillance authorities.
 Regulator Relations coordinates the mechanics; the head owns the
 decision to treat the AI Office as an active participant in the
 filing engagement, not as a passive downstream recipient.
@@ -466,21 +467,18 @@ extends. The EU AI Office sits alongside the national CA on the
 engagement map. Chapter V of the Regulation establishes the GPAI-
 specific regime, including serious-incident notification
 obligations that the head has to know at incident time.
-<!-- needs-research: verify that Chapter V of Regulation (EU)
-2024/1689 governs GPAI provider obligations and that GPAI-
-specific serious-incident notification obligations exist and are
-distinguishable from the Article 73 regime for high-risk AI
-systems -->
+Chapter V (Articles 51–56) governs GPAI model providers, and
+Article 55(1)(c) imposes a serious-incident reporting duty on
+providers of GPAI models with systemic risk that is distinct from
+the high-risk Article 73 regime.
 
 The head decides at incident time whether the event triggers a
 GPAI-specific notification in addition to the Article 73 notification
 to the national CA. GC advises on the characterisation. Regulator
-Relations coordinates the mechanics — whether the AI Office is
-notified directly, notified through the national CA, or notified
-in parallel via a distinct channel.
-<!-- needs-research: verify the specific notification mechanism for
-GPAI serious incidents to the EU AI Office — direct, via national
-CA, or parallel — including exact article reference -->
+Relations coordinates the mechanics under Article 55(1)(c), which
+requires the GPAI-systemic-risk-provider report to run directly to
+the AI Office with parallel notification to national competent
+authorities as appropriate.
 The classification meeting and the filing-decision meeting extend
 to cover the GPAI position: a GPAI provider does not treat the AI
 Office as an afterthought to the national-CA filing. The AI Office

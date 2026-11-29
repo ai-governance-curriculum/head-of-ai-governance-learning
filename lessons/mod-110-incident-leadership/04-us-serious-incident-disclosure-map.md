@@ -87,9 +87,8 @@ function owns the parent cybersecurity-breach-notification
 surfaces — but none of them owns the head's cross-surface
 view. The head's map says: given the current AI portfolio
 per the AIMS inventory
-([[mod-102-running-the-program]] chapter 06
-<!-- needs-research: verify mod-102 chapter number for the
-AIMS inventory -->), given the enterprise's jurisdictional
+([[mod-102-running-the-program]] chapter 06), given the
+enterprise's jurisdictional
 footprint, and given the current state of each regime,
 *these are the disclosure surfaces a serious AI incident
 plausibly triggers, and this is who signs each one*.
@@ -100,8 +99,7 @@ regulatory-change-management discipline from
 cadence — quarterly at minimum, more frequently when a
 named regime moves — and ratified in the CxO-adjacency map
 from [[mod-101-role-scope-and-leadership-shape]] chapter 06
-<!-- needs-research: verify mod-101 chapter number for the
-CxO-adjacency map --> so that GC, the Chief Privacy
+so that GC, the Chief Privacy
 Officer, securities counsel, the CISO, and the head all
 read the same artefact. It is exercised in the disclosure-
 map rehearsal alongside the Article 73 rehearsal so that
@@ -114,35 +112,28 @@ jurisdiction discipline that keeps the sequence coherent.
 ## Colorado AI Act (SB24-205)
 
 Colorado's Consumer Protections for Artificial Intelligence
-Act — SB24-205, enacted in 2024, with effective provisions
-that begin operating in 2026 — is the first US state
-statute that names an AI-specific serious-incident-adjacent
-notification obligation. <!-- needs-research: verify
-SB24-205 effective date, the specific notification provision
-text, and the current state of any 2025-2026 amendments,
-including implementing regulations promulgated by the
-Colorado Attorney General under the act --> The act applies
+Act — SB24-205, enacted in 2024, with its original February 1,
+2026 effective date subsequently delayed by SB25B-004 and the
+statute then repealed and reenacted by SB26-189 (the Automated
+Decision-Making Technology in Consequential Decisions Act)
+effective January 1, 2027, with the Colorado AG's implementing
+rules adopted November 19, 2026 at 4 CCR 904-6 — is the first
+US state statute that names an AI-specific serious-incident-
+adjacent notification obligation. The act applies
 to developers and deployers of "high-risk artificial
 intelligence systems" — systems that make, or are a
 substantial factor in making, consequential decisions in
 categories including employment, education, financial
 services, essential government services, health care,
-housing, insurance, and legal services. <!-- needs-research:
-verify the SB24-205 definition of "high-risk artificial
-intelligence system" and the enumerated consequential-
-decision categories -->
+housing, insurance, and legal services (SB24-205 §6-1-1701).
 
 The notification-adjacent obligation on the map is the
 deployer's duty, on discovery that the deployment has caused
 or is reasonably likely to have caused algorithmic
-discrimination, to notify the Colorado Attorney General
-within a specified window. <!-- needs-research: verify the
-specific text of the Colorado AG notification obligation —
-the trigger phrase ("algorithmic discrimination" as defined
-in the act), the timing from discovery, the content
-required in the notification, and whether the notification
-runs to the AG directly or through another channel --> The
-head's map carries the trigger (algorithmic discrimination
+discrimination, to send direct notice to the Colorado Attorney
+General no later than 90 days after discovery (SB24-205
+§6-1-1703, carried forward in the SB26-189 successor framework).
+The head's map carries the trigger (algorithmic discrimination
 as the act defines it, not the general term of art), the
 timeline (from discovery, not from the incident event), the
 recipient (the Colorado Attorney General's office), the
@@ -154,12 +145,12 @@ regulated data is also implicated.
 The head does not treat the Colorado obligation as a
 novelty because it is the first of its kind. The head
 treats it as a template for the state-level AI-notification
-regimes under active legislative development in a growing
-number of state capitals. <!-- needs-research: verify the
-current state-legislative landscape for AI-specific serious-
-incident notification statutes as of the current authoring
-window; identify which additional states have enacted or
-introduced comparable bills --> The map is designed to
+regimes under active legislative development in other state
+capitals, even though as of late 2026 no other state has
+enacted a comparable deployer-to-AG incident-notification
+obligation (bills in Virginia and Connecticut failed, Texas
+TRAIGA reaches only governmental-agency disclosures, and
+California SB 420 remains pending). The map is designed to
 accept additional state-level rows as those regimes move,
 picked up by the refresh cadence. The coordination
 touchpoint is GC's Colorado-admitted counsel, the head, and
@@ -171,12 +162,10 @@ for insurance).
 ## NAIC AI Model Bulletin
 
 The National Association of Insurance Commissioners (NAIC)
-adopted the Model Bulletin on the Use of Artificial
-Intelligence Systems by Insurers in 2023, and the bulletin
-has been adopted or adapted by a growing set of state
-insurance commissioners since. <!-- needs-research: verify
-the 2023 NAIC Model Bulletin publication date, the exact
-title, and the current state-by-state adoption status -->
+adopted the *Model Bulletin: Use of Artificial Intelligence
+Systems by Insurers* at its December 4, 2023 plenary, and the
+bulletin has been adopted or adapted by roughly 28 state
+insurance commissioners plus DC since.
 The bulletin is not a statute; it is a guidance instrument
 the commissioners use to communicate supervisory
 expectations to authorised insurers. In adopting states, the
@@ -187,14 +176,18 @@ the next examination cycle.
 
 The map has to carry the NAIC surface for an enterprise
 that operates as an authorised insurer in any state that
-has adopted the bulletin. <!-- needs-research: verify the
-specific notification-adjacent expectations in the NAIC
-Model Bulletin — whether the bulletin expects an insurer to
-notify the state commissioner of AI-system incidents that
-materially affect the insurer's compliance with the state
-insurance code, and if so under what trigger and timing -->
-The trigger, recipient, and timing vary state-by-state
-because each state's adoption is a state-specific act. The
+has adopted the bulletin. The bulletin itself does not
+impose a stand-alone AI-incident notification obligation
+to the commissioner; it sets supervisory expectations for
+the insurer's AI Systems Program and the documentation a
+commissioner may request at examination or in a market-
+conduct or other inquiry. Separate regimes — notably state
+adoptions of the NAIC Insurance Data Security Model Law —
+continue to govern cybersecurity-event reporting
+independently. The trigger, recipient, and timing of
+whatever commissioner-facing communication the incident
+produces therefore vary state-by-state because each
+state's adoption is a state-specific act. The
 head's map carries one row per adopting state where the
 enterprise is authorised.
 
@@ -218,11 +211,9 @@ Where the enterprise operates as a HIPAA-covered entity or
 as a business associate to one, and an AI system triggers
 an unauthorised acquisition, access, use, or disclosure of
 protected health information (PHI), the HIPAA Breach
-Notification Rule at 45 CFR 164.400 through 164.414
-governs. <!-- needs-research: verify the current text and
-effective status of 45 CFR 164.400-164.414, and any AI-
-specific interpretive guidance HHS has issued on the rule
-in the current authoring window --> The rule is not AI-
+Notification Rule at 45 CFR 164.400 through 164.414 (Subpart
+D of Part 164) governs; HHS OCR has not issued AI-specific
+interpretive guidance under the rule as of late 2026. The rule is not AI-
 specific — it applies to any breach of unsecured PHI — but
 it catches AI-driven exposures without needing to. An AI-
 enabled clinical-decision-support tool that surfaces one
@@ -238,11 +229,7 @@ breaches, without unreasonable delay and no later than 60
 days for larger breaches), and media notification (for
 breaches affecting more than 500 residents of a state or
 jurisdiction, notice to prominent media outlets serving the
-state or jurisdiction). <!-- needs-research: verify the
-current individual-notification timeline, the 500-
-individual media-notification threshold, and the Secretary-
-notification timing bands under 45 CFR 164.404, 164.406, and
-164.408 -->
+state or jurisdiction) (45 CFR 164.404, 164.406, 164.408).
 
 The head's role on the HIPAA surface is coordination, not
 signature. The signature and the operational filing sit
@@ -269,13 +256,11 @@ marketing authorisation for an AI/ML-enabled medical device
 — Software as a Medical Device (SaMD) or software in a
 regulated medical device — the FDA's Medical Device
 Reporting (MDR) regime at 21 CFR Part 803 governs adverse-
-event and malfunction reporting. <!-- needs-research: verify
-the current scope of 21 CFR Part 803, the reporting
-timelines (typically 30-day for adverse events and
-malfunctions, 5-day for reportable events requiring
-remedial action to prevent an unreasonable risk of
-substantial harm), and any FDA-issued AI/ML-specific
-interpretive guidance in the current authoring window --> An
+event and malfunction reporting, with manufacturer 30-day
+reports for deaths, serious injuries, and reportable
+malfunctions (21 CFR 803.50) and 5-work-day reports for
+events requiring remedial action to prevent an unreasonable
+risk of substantial harm (21 CFR 803.53). An
 AI/ML-enabled device triggers the same MDR obligations as
 any other regulated device when a malfunction contributes
 or could contribute to death or serious injury.
@@ -286,12 +271,11 @@ interaction with the Predetermined Change Control Plan
 allows manufacturers to specify, at the time of initial
 device authorisation, a set of pre-authorised modifications
 the manufacturer can implement without a new submission —
-the PCCP. <!-- needs-research: verify the current state of
-the FDA's PCCP framework, including the January 2025
-guidance on Marketing Submission Recommendations for a
-Predetermined Change Control Plan for Artificial
-Intelligence-Enabled Device Software Functions, and any
-2025-2026 updates --> Where a device malfunction is
+the PCCP. FDA finalised its *Marketing Submission
+Recommendations for a Predetermined Change Control Plan for
+Artificial Intelligence-Enabled Device Software Functions*
+guidance in December 2024 (with the agency webinar on the
+final guidance on January 14, 2025). Where a device malfunction is
 traceable to a modification made under the PCCP, the MDR
 obligation is unchanged, but the enterprise's account has
 to reference the PCCP authorisation — what was pre-
@@ -336,20 +320,17 @@ the enterprise's response posture to a discovered AI-driven
 employment-discrimination incident is a filing-adjacent
 decision the head co-owns.
 
-The EEOC's May 2022 technical assistance document on the
+The EEOC's May 12, 2022 technical assistance document on the
 Americans with Disabilities Act and the use of software,
 algorithms, and AI to assess job applicants and employees,
-and the May 2023 technical assistance document on Title VII
-and AI-driven employment decisions, together establish the
-current EEOC interpretive posture. <!-- needs-research:
-verify the publication dates and current status of the EEOC
-2022 ADA guidance and the EEOC 2023 Title VII guidance on
-AI-driven employment decisions, and any 2024-2026 updates or
-superseding documents; verify current DOL / OFCCP guidance
-on AI in federal-contractor employment decisions --> Neither
-document establishes a notification obligation, but both
-establish the interpretive lens the EEOC applies when a
-charge is filed. The head's map carries the interpretive
+and its May 18, 2023 technical assistance document on Title
+VII and AI-driven employment decisions, together established
+the EEOC's interpretive posture; both documents were removed
+from the EEOC's website in late January 2025 under the then-
+Acting Chair, though the underlying Title VII and ADA
+obligations they interpret are unchanged, and the
+interpretive logic they set out remains the lens a charge
+filing is argued against. The head's map carries the interpretive
 lens so that at incident time the head knows what evidence
 the enterprise has to preserve (adverse-impact analysis,
 validation studies, four-fifths-rule analysis where
@@ -359,21 +340,19 @@ affected talent function, GC's labour-and-employment
 counsel).
 
 For federal contractors, the OFCCP's affirmative-action
-compliance framework adds a proactive-monitoring obligation
-that composes with the AI-in-HR incident response. Where an
-AI system's operation has produced an adverse-impact
-pattern, the contractor's affirmative-action plan has to
-acknowledge the pattern and describe the corrective action,
-and the OFCCP may open a compliance evaluation on that
-basis. <!-- needs-research: verify the current OFCCP
-compliance-evaluation framework and any AI-specific
-enforcement priorities or guidance issued in the 2024-2026
-window --> The map carries the OFCCP surface as a distinct
+compliance framework historically added a proactive-
+monitoring obligation that composed with the AI-in-HR
+incident response. That framework was substantially
+contracted after Executive Order 14173 (January 21, 2025)
+revoked Executive Order 11246 and OFCCP finalised rescission
+rules in 2026; the agency's April 2024 non-binding AI
+guidance for federal contractors has not been replaced, and
+Section 503 and VEVRAA obligations survive in narrower
+form. The map carries the OFCCP surface as a distinct
 row. The coordination touchpoint is the CHRO per the CHRO
 coordination chapter in
-[[mod-109-cross-enterprise-leadership]] <!-- needs-research:
-verify the mod-109 chapter for CHRO coordination on HR-in-
-AI incidents -->, GC's labour-and-employment counsel, the
+[[mod-109-cross-enterprise-leadership]] chapter 08, GC's
+labour-and-employment counsel, the
 head, and (where an adverse-impact pattern requires public-
 facing acknowledgement) the CCO. The head signs the AI-
 substantive attachment to any EEOC position statement or
@@ -397,13 +376,16 @@ data-exposure dimension is nearly always also a state-
 breach-notification event.
 
 The California Privacy Protection Agency (CPPA) is the
-enforcement authority for the California Consumer Privacy
-Act as amended by the California Privacy Rights Act
-(CCPA/CPRA). <!-- needs-research: verify the current CPPA
-enforcement authority under CCPA/CPRA, the current text of
-the California data-breach notification statute at Civil
-Code Section 1798.82, and any CPPA-issued guidance on AI-
-adjacent breach notification --> The California regime
+rulemaking and enforcement authority for the California
+Consumer Privacy Act as amended by the California Privacy
+Rights Act (CCPA/CPRA); California's breach-notification
+statute at Civil Code §1798.82 was tightened by SB 446 to a
+hard 30-day notification deadline effective January 1, 2026,
+and the CPPA finalised its ADMT, risk-assessment, and
+cybersecurity-audit regulations in 2025 (effective January
+1, 2026, with ADMT compliance by January 1, 2027) — those
+regulations govern AI consumer-rights and risk-assessment
+mechanics, not §1798.82 breach-notification mechanics. The California regime
 establishes a private-right-of-action dimension for breaches
 of unencrypted or unredacted personal information,
 notification obligations to affected California residents,
@@ -415,24 +397,23 @@ California is one row. Every other state has its own
 breach-notification statute with its own trigger, timing,
 recipient (typically the state AG, sometimes the state's
 consumer-protection authority, sometimes a state-specific
-data-protection commissioner), and content requirements.
-<!-- needs-research: verify the current 50-state plus DC
-and territories breach-notification statutory landscape,
-the states that have amended their statutes in the 2023-2026
-window to address AI-driven exposures explicitly, and any
-interstate coordination frameworks --> The map carries one
+data-protection commissioner), and content requirements —
+all fifty states plus DC, Puerto Rico, Guam, and the US
+Virgin Islands have enacted breach-notification statutes,
+and while several states have tightened timelines in 2024-
+2026, no state has amended its breach-notification statute
+to address AI-driven exposures as a distinct category. The map carries one
 row per state where the enterprise has sufficient user
 footprint to be plausibly in scope. For a consumer-facing
 enterprise, that is typically all fifty states plus DC plus
 territories.
 
 The state-AG surface is the map surface most exposed to
-timing patchwork. Timelines vary from as short as thirty
-days from discovery in some states to "without unreasonable
-delay" framing in others, and the what-counts-as-discovery
-threshold varies. <!-- needs-research: verify the current
-spread of state breach-notification timelines and discovery-
-trigger definitions across US states --> The map does not
+timing patchwork. Timelines vary from as short as 10 days
+(Puerto Rico's DACO notice) and 30 days (California,
+Florida, Colorado, Washington) through 45- and 60-day
+windows to "without unreasonable delay" framing in others,
+and the what-counts-as-discovery threshold varies. The map does not
 attempt to resolve the specific timing against every state
 at incident time — that is the Chief Privacy Officer's
 operational work. The map's role at leadership scope is to
@@ -455,14 +436,12 @@ incident disclosure item the SEC adopted in the 2023
 Cybersecurity Risk Management, Strategy, Governance, and
 Incident Disclosure rule — the four-business-day
 disclosure obligation runs from the enterprise's
-determination that the incident is material.
-<!-- needs-research: verify the current text of Item 1.05 of
-Form 8-K, the four-business-day timeline from materiality
-determination (not from incident discovery), the delayed-
-disclosure exception for national-security or public-safety
-concerns, and any SEC-issued interpretive guidance in the
-current authoring window on AI-specific applications of
-Item 1.05 --> The rule catches AI incidents where the event
+determination that the incident is material (SEC Release
+33-11216), with a delayed-disclosure exception where the US
+Attorney General notifies the SEC in writing that disclosure
+poses a substantial risk to national security or public
+safety, and with Corp Fin staff interpretive statements and
+C&DIs clarifying the rule's operation. The rule catches AI incidents where the event
 has a cybersecurity nexus — an AI system compromise that
 constitutes unauthorised access to the enterprise's
 information systems, or an AI-driven data exposure that
@@ -471,13 +450,14 @@ definition — and where the enterprise determines the
 incident is material to a reasonable investor.
 
 The AI-specific interpretation of Item 1.05 is actively
-evolving. <!-- needs-research: verify the current SEC posture
-on whether an AI-specific incident with no traditional
-security-perimeter breach dimension (for example, a
-jailbreak that produced harmful downstream output without
-any information-system compromise) triggers Item 1.05, and
-whether the SEC has issued interpretive guidance or brought
-enforcement matters that address AI-specific incidents -->
+evolving: the SEC has not issued a C&DI or interpretive
+release specifically addressing AI-only incidents with no
+information-system-compromise dimension, but at least one
+registrant (CB Financial Services) has filed an Item 1.05
+report triggered by unauthorised internal AI use rather than
+an external intrusion, which registrants are reading as a
+signal that insider AI misuse can fall within the rule's
+scope when material.
 The head's map does not resolve the evolving interpretive
 question; the head's securities counsel and disclosure
 committee resolve it against the specific incident. The map
@@ -512,12 +492,14 @@ bank, a state member bank, a bank holding company, or a
 non-bank subsidiary subject to Federal Reserve or OCC
 supervision — the parent Model Risk Management (MRM)
 framework the enterprise operates under is anchored in the
-Federal Reserve's SR 11-7 supervisory guidance and the
-OCC's parallel OCC 2011-12 guidance. <!-- needs-research:
-verify the current effective status of SR 11-7 and OCC
-2011-12, whether either has been amended or superseded, and
-any 2024-2026 supervisory letters or guidance the Federal
-Reserve or OCC has issued on AI/ML model risk --> The MRM
+Federal Reserve's SR 11-7 supervisory guidance and the OCC's
+parallel OCC Bulletin 2011-12 guidance (jointly issued April
+4, 2011 and adopted by the FDIC via FIL-22-2017), overlaid
+by more recent AI/ML-focused supervisory material — FINRA
+Regulatory Notice 24-09 on generative AI, OCC Bulletin
+2025-26 on MRM flexibility for community banks, and the
+OCC's 2026 supervisory framework for generative and agentic
+AI. The MRM
 framework is not a serious-incident notification regime in
 the shape of Article 73 — supervision runs through the
 ongoing examination cycle rather than through discrete
@@ -543,11 +525,14 @@ model-risk supervisory frameworks — the insurance
 industry's evolving NAIC-adopted model-risk expectations,
 FINRA and SEC posture on algorithmic-trading model risk,
 CMS posture on AI in payment and coverage decisions — the
-map carries the sector's equivalent row. <!-- needs-research:
-verify current sector-specific model-risk frameworks in
-insurance (NAIC-adjacent), securities (FINRA / SEC on
-algorithmic trading), and health-care (CMS on AI in payment
-and coverage) --> The coordination touchpoint is the CRO,
+map carries the sector's equivalent row — the NAIC AI Model
+Bulletin's AIS Program expectations for insurers, FINRA
+Regulatory Notice 24-09 and the SEC's market-access-controls
+regime under Rule 15c3-5 together with Regulation SCI and
+Regulation ATS for algorithmic trading, and CMS's 2024
+Medicare Advantage prior-authorisation rule (CMS-0057-F)
+together with CMS guidance that AI may assist but not
+replace individualised medical-necessity determinations. The coordination touchpoint is the CRO,
 the MRM function head, GC's bank-regulatory counsel, the
 head, and the audit committee's Model Risk Committee chair.
 
