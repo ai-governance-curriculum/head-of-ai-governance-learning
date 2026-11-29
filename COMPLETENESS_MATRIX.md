@@ -2,7 +2,7 @@
 
 AI Governance Curriculum · Level 60 · [learning](https://github.com/ai-governance-curriculum/head-of-ai-governance-learning) · [solutions](https://github.com/ai-governance-curriculum/head-of-ai-governance-solutions)
 
-_Generated 2026-11-03 by `aicg org completeness`._
+_Generated 2026-11-29 by `aicg org completeness`._
 
 **Overall: 50%**
 
@@ -24,10 +24,10 @@ _Generated 2026-11-03 by `aicg org completeness`._
 | `mod-107-program-measurement-and-maturity` | ✅ Complete | 43,905 | 6 | 5 | — | 0/5 |
 | `mod-108-leading-the-governance-function` | ✅ Complete | 56,446 | 7 | 6 | — | 0/6 |
 | `mod-109-cross-enterprise-leadership` | ✅ Complete | 57,722 | 12 | 6 | — | 0/6 |
-| `mod-110-incident-leadership` | ✅ Complete | 64,788 | 7 | 5 | — | 0/5 |
+| `mod-110-incident-leadership` | ✅ Complete | 64,900 | 7 | 5 | — | 0/5 |
 | `mod-111-sector-program-leadership` | ✅ Complete | 38,324 | 8 | 7 | — | 0/7 |
 | `mod-112-certifications-career-path-community-leadership` | ✅ Complete | 37,111 | 6 | 5 | — | 0/5 |
-| `mod-113-budget-vendor-p-and-l-and-investment-case` | ✅ Complete | 79,408 | 8 | 6 | — | 0/6 |
+| `mod-113-budget-vendor-p-and-l-and-investment-case` | ✅ Complete | 79,702 | 8 | 6 | — | 0/6 |
 
 ## How this is calculated
 
