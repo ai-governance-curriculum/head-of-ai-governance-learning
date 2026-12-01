@@ -74,9 +74,13 @@ conformity-assessment body. Accreditation runs from an IAF-member
 accreditation body — UKAS in the United Kingdom, ANAB in the
 United States, DAkkS in Germany, and the equivalent national
 accreditation body wherever the enterprise operates. Named CBs
-that hold or are pursuing accreditation for ISO/IEC 42001 include
-BSI, PECB, TÜV Rheinland, TÜV SÜD, DNV, and DEKRA.
-<!-- needs-research: verify current accredited-CB roster for ISO/IEC 42001 against ISO/IEC 42006 and IAF-member accreditation registers before citing at CFO or audit-committee depth. -->
+with publicly reported ISO/IEC 42001 accreditation — across
+ANAB, UKAS, and RvA — include BSI, DNV, LRQA, NQA, TÜV NORD,
+TÜV Rheinland, DEKRA, DQS, SGS, Schellman, Coalfire, and A-LIGN,
+with BSI reported as the first body to hold triple ANAB / UKAS
+/ RvA accreditation. The head verifies the current IAF-register
+entry for a candidate CB against ISO/IEC 42006 before citing at
+CFO or audit-committee depth.
 
 The CB runs the certification cycle: an initial certification
 audit at year zero (Stage 1 followed by Stage 2), annual
@@ -100,13 +104,14 @@ spent.
 ### ForHumanity IAAIS auditor
 
 ForHumanity is an independent AI-audit body whose Independent
-Audit of AI Systems (IAAIS) criteria cover algorithmic risk,
-ethics, bias, cybersecurity, and trust, with sector-specific
-overlays. The audit is delivered by ForHumanity-certified
-auditors — practitioners who have completed the ForHumanity
-audit-preparation programme and are qualified to deliver IAAIS
-engagements.
-<!-- needs-research: verify current IAAIS criteria set and auditor roster at forhumanity.center. -->
+Audit of AI Systems (IAAIS) criteria cover ethics, bias,
+privacy, trust, and cybersecurity for AI, Algorithmic, and
+Autonomous (AAA) systems, with sector-specific overlays
+(for example EU AI Act, GDPR, NYC AEDT bias audit, Children's
+Code). The audit is delivered by ForHumanity Certified Auditors
+(FHCA) — practitioners who have completed ForHumanity University
+exams and are qualified to deliver IAAIS engagements
+([ForHumanity](https://forhumanity.center/)).
 
 The commercial shape is retained-scope-with-per-engagement-fee.
 The enterprise establishes a retained relationship with a
@@ -121,12 +126,13 @@ relationship.
 
 BABL AI is an independent AI-audit provider anchored in fairness
 and algorithmic-audit craft. Its service catalog spans
-algorithmic-audit engagements, credentialed auditor training
-(Algorithm Bias Auditor and adjacent credentials), and advisory
-services on algorithmic risk, with engagements scoped to specific
-high-impact AI systems (hiring, lending, healthcare, education,
-insurance) and to sector-specific overlays.
-<!-- needs-research: verify current BABL AI service catalog at babl.ai. -->
+audit and assurance engagements, credentialed auditor training
+through its Algorithmic Bias Lab (including an AI and Algorithm
+Auditor Certificate Program), and advisory, consulting, and
+expert-testimony services on algorithmic risk, with engagements
+scoped to specific high-impact AI systems (hiring, lending,
+healthcare, education, insurance) and to sector-specific overlays
+([BABL AI](https://babl.ai/)).
 
 The commercial shape resembles ForHumanity's — retained-scope
 with per-engagement fee — although engagements are typically
@@ -136,12 +142,13 @@ broad management-system criteria set.
 
 ### Big Four external audit engagement
 
-Deloitte, EY, PwC, and KPMG each operate an AI-assurance practice
-within their broader assurance line of business, typically
-covering AI-risk-management-framework alignment (NIST AI RMF,
-ISO/IEC 42001), AI-model risk management, AI-governance-programme
+Deloitte (AI Risk), EY (EY.ai Risk / Responsible AI), PwC
+(AI Assurance / Responsible AI), and KPMG (Trusted AI) each
+operate an AI-assurance practice within their broader assurance
+line of business, typically covering AI-risk-management-framework
+alignment (NIST AI RMF, ISO/IEC 42001, EU AI Act, SR-11-7 where
+relevant), AI-model risk management, AI-governance-programme
 design and assessment, and adjacent advisory work.
-<!-- needs-research: verify current AI-assurance service positioning at each of Deloitte, EY, PwC, KPMG. -->
 
 The commercial shape is statement-of-work per engagement. The
 head, the CFO's controller, and (where relevant) the audit
@@ -155,25 +162,30 @@ Big Four engagements carry an overlay unique in this category:
 the *auditor-independence overlay*. If any of the Big Four is
 the enterprise's financial-statement auditor, that firm is
 generally restricted from providing certain non-audit services
-to the enterprise under auditor-independence rules — SEC and
-PCAOB rules in the United States, FRC rules in the United
-Kingdom, and equivalent regulator frameworks in the EU,
-Australia, Canada, Singapore, and elsewhere.
-<!-- needs-research: verify the current applicable auditor-independence rule set (SEC/PCAOB, FRC, ESMA/IAASB, equivalent) against the enterprise's specific jurisdictional and listing footprint before scoping any Big Four AI-assurance engagement. -->
+to the enterprise under auditor-independence rules — SEC
+Rule 2-01 and PCAOB Rule 3520 in the United States, FRC Ethical
+Standard requirements in the United Kingdom, and equivalent
+regulator frameworks in the EU (including EU Audit Regulation
+537/2014 and ESMA / IAASB-adjacent guidance), Australia, Canada,
+Singapore, and elsewhere. The applicable rule set varies with the
+enterprise's jurisdictional and listing footprint; the head
+verifies it before scoping any engagement.
 The head does not scope a Big Four engagement without confirming
 which firms are eligible under the enterprise's independence
 posture.
 
 ### Specialist AI-audit firms
 
-A growing category of specialist AI-audit boutiques offers
+A growing category of specialist AI-audit boutiques — including
+firms such as BABL AI, ORCAA, Eticas, and Holistic AI — offers
 algorithmic audit, sector-specific AI audit, and red-team-and-
 assurance hybrid engagements. The specialist category is
 heterogeneous — firms differ substantially in scope, methodology,
-and depth. The head evaluates each on substantive AI-audit
-craft, named-partner assignment, case history, and the market
-weight the firm's opinions carry.
-<!-- needs-research: verify the current specialist AI-audit firm landscape — including boutique algorithmic-audit firms, sector-specialist AI-audit firms, and hybrid red-team-plus-assurance providers — before naming specific firms in the enterprise's assurance dossier. -->
+and depth, and the roster shifts as new entrants appear. The
+head evaluates each on substantive AI-audit craft, named-partner
+assignment, case history, and the market weight the firm's
+opinions carry, and verifies the current specialist roster before
+naming firms in the enterprise's assurance dossier.
 
 The commercial shape is typically statement-of-work per
 engagement, similar to the Big Four SOW pattern though at lower
@@ -445,13 +457,16 @@ If the enterprise's financial-statement auditor is one of the
 Big Four, that firm is generally restricted from providing
 certain non-audit services to the enterprise under the applicable
 auditor-independence rules. The specifics differ by jurisdiction
-and by the enterprise's listing footprint — SEC and PCAOB rules
-in the United States for SEC-registered issuers, FRC rules in
-the United Kingdom for premium-listed issuers, ESMA-adjacent
-rules in the EU for public-interest entities, and equivalent
-frameworks in Australia, Canada, Singapore, Hong Kong, and
-elsewhere.
-<!-- needs-research: verify the specific auditor-independence rule set applicable to the enterprise — its jurisdictional footprint, listing status, public-interest-entity status — before scoping any Big Four AI-assurance engagement. -->
+and by the enterprise's listing footprint — SEC Rule 2-01 and
+PCAOB Rule 3520 in the United States for SEC-registered issuers,
+FRC Ethical Standard requirements in the United Kingdom for
+premium-listed issuers, EU Audit Regulation 537/2014 and ESMA-
+adjacent rules in the EU for public-interest entities, and
+equivalent frameworks in Australia, Canada, Singapore, Hong
+Kong, and elsewhere. The applicable rule set turns on the
+enterprise's jurisdictional footprint, listing status, and
+public-interest-entity status; the head verifies it before
+scoping any Big Four AI-assurance engagement.
 
 The head coordinates with the CFO's controller and the audit
 committee chair before scoping any Big Four AI-assurance

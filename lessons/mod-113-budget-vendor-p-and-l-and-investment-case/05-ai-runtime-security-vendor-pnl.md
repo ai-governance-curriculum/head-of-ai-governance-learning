@@ -72,74 +72,85 @@ the head verifies current scope against current public material
 before signing anything.
 
 **Robust Intelligence.** AI security and validation platform
-covering pre-deployment testing and runtime protection. Believed
-acquired by Cisco in 2024; the acquisition changes the
-enterprise-account posture materially — the head is negotiating
-with a large-enterprise-security-vendor parent rather than with
-the acquired-brand independent team.
-<!-- needs-research: verify Cisco / Robust Intelligence acquisition status and current product-line positioning under Cisco. -->
+covering pre-deployment testing and runtime protection. Acquired
+by Cisco in October 2024 and now positioned as part of Cisco AI
+Defense ([Cisco announcement](https://www.cisco.com/site/us/en/products/security/ai-defense/robust-intelligence-is-part-of-cisco/index.html));
+the acquisition changes the enterprise-account posture
+materially — the head is negotiating with a large-enterprise-
+security-vendor parent rather than with the acquired-brand
+independent team.
 
-**Lakera Guard.** LLM prompt-injection defence and guardrails
-positioning, developer-first go-to-market. The company also
-maintains the Gandalf prompt-injection benchmark as a community-
-visible artefact that has drawn attention to the category.
-<!-- needs-research: verify current Lakera Guard product scope, deployment shape, and Gandalf benchmark positioning. -->
+**Lakera Guard.** Hosted API for prompt-injection, jailbreak,
+and PII-leak detection, developer-first go-to-market. The
+company also maintains the Gandalf prompt-injection challenge
+and the PINT benchmark as community-visible artefacts that have
+drawn attention to the category ([Lakera](https://www.lakera.ai/)).
 
-**Calypso AI.** LLM security and observability positioning for
-enterprise, with government-adjacent positioning in the go-to-
-market.
-<!-- needs-research: verify current Calypso AI product scope and government-adjacent positioning. -->
+**CalypsoAI.** Enterprise LLM control-plane positioning —
+policy enforcement, guardrails, and agentic red-teaming across
+LLM providers — with government-adjacent positioning in the
+go-to-market. Acquired by F5 in September 2025 and now
+integrated into F5's application-security portfolio, which shifts
+the enterprise-account posture to a large-vendor parent.
 
-**HiddenLayer.** Model-security platform positioning covering
-adversarial-ML detection and model-supply-chain protection.
-<!-- needs-research: verify current HiddenLayer product scope, particularly the split between adversarial-ML detection and model-supply-chain protection. -->
+**HiddenLayer.** Model-security platform marketed as four
+modules — AI Discovery, AI Supply Chain Security, AI Attack
+Simulation, and AI Runtime Security — spanning adversarial-ML
+detection and model-supply-chain protection ([HiddenLayer AISec Platform](https://hiddenlayer.com/aisec-platform/)).
 
 **Protect AI.** AI security spanning ML-model scanning
 (ModelScan), SBOM-for-ML tooling, and adjacent open-source and
-commercial products. Believed acquired by Palo Alto Networks;
+commercial products. Acquired by Palo Alto Networks in July 2025
+and folded into Prisma AIRS ([Palo Alto Networks announcement](https://www.paloaltonetworks.com/company/press/2025/palo-alto-networks-completes-acquisition-of-protect-ai));
 the acquisition, like the Cisco / Robust Intelligence
 acquisition, changes the enterprise-account posture.
-<!-- needs-research: verify Palo Alto Networks / Protect AI acquisition status and current product-line positioning under Palo Alto Networks. -->
 
-**HydroX AI.** AI security and red-teaming positioning.
-<!-- needs-research: verify current HydroX AI product scope and red-teaming go-to-market posture. -->
+**HydroX AI.** AI security and red-teaming positioning,
+built around a KnowYourAI red-teaming surface paired with a
+Safety Firewall for real-time threat detection ([HydroX AI](https://www.hydrox.ai/)).
 
-**Cranium.** AI security and third-party risk posture covering
-the model-supply-chain angle for enterprises that consume many
-third-party models.
-<!-- needs-research: verify current Cranium product scope and third-party-risk positioning. -->
+**Cranium.** AI security and governance platform covering the
+model-supply-chain angle and third-party-AI risk for enterprises
+that consume many third-party models, including AI-BOM
+generation and a KnowYourAI joint offering with Supply Wisdom
+([Cranium AI](https://cranium.ai/)).
 
-**TrojAI.** Model-security platform anchored in adversarial-ML
-and model-firewall positioning.
-<!-- needs-research: verify current TrojAI product scope, particularly the model-firewall claim. -->
+**TrojAI.** Model-security platform pairing build-time red
+teaming (TrojAI Detect) with an inline runtime AI firewall
+(TrojAI Defend). Acquired by A10 Networks in June 2026, which
+shifts the enterprise-account posture to a network-infrastructure
+parent ([TrojAI](https://troj.ai/)).
 
 Beyond the named-vendor list, the head maintains awareness of
 four adjacent categories that overlap the runtime-security P&L
 without belonging entirely inside it.
 
 - **Red-team-as-a-service specialists.** A set of firms
-  specialising in AI red-team engagements — some pure-play, some
-  extensions of established offensive-security firms.
-  <!-- needs-research: verify current red-team-as-a-service specialist landscape for AI systems; note pure-play entrants and offensive-security-firm extensions. -->
+  specialising in AI red-team engagements — AI-native pure-play
+  entrants alongside AI-specialist arms of established
+  offensive-security firms such as NCC Group, Bishop Fox,
+  IOActive, and Trail of Bits. The head verifies the current
+  roster against the enterprise's threat model before scoping.
 - **ML-BOM / model-supply-chain attestation tooling.**
-  CycloneDX ML-BOM and SPDX 3.0 AI profile are the reference
-  formats emerging in the community; commercial tooling from
-  Cranium, HiddenLayer, Protect AI, and adjacent parties
-  produces or consumes these formats.
-  <!-- needs-research: verify current CycloneDX ML-BOM and SPDX 3.0 AI profile status; verify which named commercial vendors produce or consume them. -->
-- **Prompt-injection benchmark projects.** Lakera Gandalf as a
-  visible example; other academic and community benchmarks
-  exist and evolve.
-  <!-- needs-research: verify current prompt-injection benchmark landscape; note academic vs commercial provenance for each. -->
+  CycloneDX ML-BOM (v1.7, published as ECMA-424 in December
+  2025) and the SPDX 3.0 AI profile (finalised mid-2025) are
+  the reference formats maturing in the community; commercial
+  tooling from Cranium, HiddenLayer, Protect AI, and adjacent
+  parties produces or consumes these formats.
+- **Prompt-injection benchmark projects.** Lakera Gandalf and
+  the Lakera PINT benchmark as commercially-anchored examples;
+  academic and community benchmarks (LongPIBench, MetaPI, and
+  adjacent work appearing in venues like AISec / ACM CCS) exist
+  and evolve on their own cadence.
 - **The CISO-adjacent traditional security stack expanding into
-  AI.** Wiz, Snyk, Crowdstrike, Palo Alto Networks, and peers
-  are extending their existing platforms into AI-specific
-  coverage. This matters to the head because the CISO's
-  incumbent security stack will make coverage claims into the
-  head's runtime-security portfolio; the head has to run a
-  substantive coverage-gap analysis rather than defer to the
-  claim.
-  <!-- needs-research: verify current AI-security product-line status for Wiz, Snyk, Crowdstrike, Palo Alto Networks, and other CISO-adjacent traditional-security vendors. -->
+  AI.** Wiz AI-SPM (now inside Google Cloud), Snyk Evo AI-SPM
+  and Agent Security, CrowdStrike Falcon Cloud Security AI-SPM,
+  and Palo Alto Networks Prisma AIRS are each extending their
+  existing platforms into AI-specific coverage. This matters to
+  the head because the CISO's incumbent security stack will
+  make coverage claims into the head's runtime-security
+  portfolio; the head has to run a substantive coverage-gap
+  analysis rather than defer to the claim.
 
 The head does not need a substantive relationship with every
 vendor in this map. The head does need to hold it well enough
@@ -167,8 +178,8 @@ requirements the head cannot author personally: prompt-injection
 defence coverage against the enterprise's model deployment
 shape; prompt-injection benchmark performance against public and
 internal benchmarks the engineer chooses (Gandalf-adjacent,
-Garak, PyRIT, and whatever else survives the engineer's
-review<!-- needs-research: verify current OSS AI-security tooling landscape including Garak, PyRIT, and adjacent tools; note maintenance status and adoption. -->);
+NVIDIA-maintained Garak, Microsoft-maintained PyRIT, and
+whatever else survives the engineer's review);
 throughput at production QPS for inline-inference deployments;
 egress data-plane discipline (does the vendor's tool exfiltrate
 inference content to a vendor-hosted plane, and is that
@@ -396,7 +407,8 @@ CxO scope. The head accepts that cost when category
 fragmentation warrants it.
 
 **Open-source-anchored.** Some enterprises anchor on OSS —
-Gandalf-adjacent benchmarks, Garak, PyRIT, and adjacent tooling<!-- needs-research: verify current OSS AI-security tooling landscape and maintenance status; note projects that have moved between hobbyist and vendor-backed models. -->
+Gandalf-adjacent benchmarks, NVIDIA-maintained Garak,
+Microsoft-maintained PyRIT, and adjacent tooling
 — and use commercial tooling narrowly. This posture minimises
 lock-in and maximises transparency; it requires more level-35
 engineer time and puts the enterprise closer to the underlying

@@ -135,14 +135,16 @@ compressing the gap vs. the specialist vendors on a
 release-by-release basis.
 
 **The LLM-evaluation overlay.** Arize AI, LangSmith, Braintrust,
-HumanLoop, Confident-AI, Patronus AI, and adjacent. These
-vendors sit at the intersection of observability and evaluation
-for LLM/GenAI applications; some overlap the pure observability
-scope, some sit distinctly at the evaluation-harness scope. The
-head does not treat the LLM-eval overlay as a full substitute
-for classical-ML observability, and does not treat classical-ML
-observability as a full substitute for the LLM-eval overlay.
-<!-- needs-research: verify current product boundaries between Arize, LangSmith, Braintrust, HumanLoop, Confident-AI, and Patronus; check whether each positions as observability, evaluation, or both, and note which surface the level-35 evaluator would treat as load-bearing. -->
+Confident-AI, Patronus AI, and adjacent (noting that Humanloop
+sunset its platform in September 2025 following the Anthropic
+acqui-hire, folding its capabilities into Anthropic Console).
+These vendors sit at the intersection of observability and
+evaluation for LLM/GenAI applications; some overlap the pure
+observability scope, some sit distinctly at the evaluation-
+harness scope. The head does not treat the LLM-eval overlay as
+a full substitute for classical-ML observability, and does not
+treat classical-ML observability as a full substitute for the
+LLM-eval overlay.
 
 The head reads these three adjacencies because the
 consolidation-or-expansion decision later in this chapter turns
@@ -541,8 +543,9 @@ separate data-egress; the specialty overlay covers the sub-
 category where the hyperscaler-native option is materially
 thin. Trade-off: two tools to operate, two evidence surfaces to
 reconcile, and feature-parity gaps against the specialty vendors
-in areas the head has to read explicitly.
-<!-- needs-research: verify the current feature-parity gap between hyperscaler-native monitoring (SageMaker Model Monitor, Azure ML monitoring, Vertex AI monitoring) and the specialty observability vendors on the specific dimensions typical enterprise KRI feeds depend on. -->
+in areas the head has to read explicitly on each hyperscaler
+renewal, since the hyperscaler-native lifecycles and LLM-eval
+surfaces shift on a quarterly cadence.
 The head reads this posture as the commercially-driven option
 for enterprises deep in one hyperscaler with a large classical-
 ML portfolio, and revisits it at each renewal — the
