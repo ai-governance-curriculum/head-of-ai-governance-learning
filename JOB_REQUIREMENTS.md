@@ -2,18 +2,26 @@
 
 **Role level:** 60 (program-leadership role — AI Governance family)
 **Track:** `head-of-ai-governance-learning`
-**Research window:** 2026-06-09 → 2026-09-07 (last 90 days)
-**Today:** 2026-09-07
-**Sample size:** 31 in-window postings (target: ≥25 — met)
+**Research window:** 2026-09-11 → 2026-12-10 (last 90 days)
+**Today:** 2026-12-10
+**Sample size:** 32 in-window postings (target: ≥25 — met)
 **Delta this cycle:** additive proposals in [`.aicg/curriculum-plan-delta.json`](.aicg/curriculum-plan-delta.json) — zero additions (see continuity-bias decision below and in the delta rationale).
 
 This file documents the requirements catalog used to shape the Head of AI Governance curriculum. Raw normalised data lives in [`.aicg/job-requirements.json`](.aicg/job-requirements.json); the current curriculum lives in [`.aicg/curriculum-plan.json`](.aicg/curriculum-plan.json).
 
-## Status — 2026-09-07 live pass complete
+## Status — 2026-12-10 live pass complete
 
-The 2026-07-14 packet was authored in a bootstrap session without a live posting pass (WebSearch / WebFetch permission was not granted at call time). This cycle (2026-09-07) exercised a live multi-source pass and captured 31 distinct in-window postings across the equivalent-title set. All 13 existing requirement themes were validated against real posting evidence; the two emerging themes with the strongest signal (agentic-AI governance at 26% of the sample; shadow-AI detection & AI inventory at 10%) both fell **below** the packet's 30% frequency threshold for a curriculum addition and are flagged for the next cycle. See **Emerging themes** below and the delta rationale for detail.
+This cycle advanced the rolling 90-day window to 2026-09-11 → 2026-12-10 and captured 32 distinct in-window postings — 10 carryovers from the 2026-10 cycle that remain in-window (post-32 through post-41) plus 22 verified new leadership-shaped postings (post-42 through post-63). All 13 existing requirement themes revalidated against the fresh sample with frequencies within ±5 percentage points of the prior cycle. The agentic-AI governance signal that crossed threshold in 2026-10 softened to 0.25 this cycle (8/32) — many of the prior-cycle agentic-explicit postings fell out of window — but the `exercise-07-agentic-ai-governance-operating-slice` added inside `mod-102-running-the-program` in 2026-10 remains in place per the additive-only continuity-bias rule (removals are out of scope for this packet). No other emerging theme crosses the 30 percent threshold. See **Emerging themes** below and the delta rationale for detail.
 
-Sources fanned across LinkedIn / Indeed / Glassdoor / Workday / Greenhouse / Lever / Ashby / ATS aggregators, plus direct company careers pages for regulated-industry incumbents (US G-SIBs, Canadian G-SIBs, health insurers, health systems, pharma, insurance, defense), frontier-lab responsible-AI leadership, hyperscaler responsible-AI teams, AI-governance tool vendors, Big-4 / consulting AI-governance practices, and public sector (UK HMRC / Defra). Detail per posting is in [`.aicg/job-requirements.json`](.aicg/job-requirements.json) → `postings`.
+Sources fanned across LinkedIn / Indeed / Glassdoor / Workday / Greenhouse / Lever / Ashby / ATS aggregators, plus direct company careers pages for regulated-industry incumbents (US G-SIBs, Canadian G-SIBs, UK G-SIBs, health insurers, pharma, insurance, asset managers, crypto exchanges), big-tech responsible-AI leadership (Microsoft Office of Responsible AI; Google Public Sector), AI-governance tool vendors, Big-4 / consulting AI-governance practices (Mott MacDonald), and US state public sector (Commonwealth of Pennsylvania). Detail per posting is in [`.aicg/job-requirements.json`](.aicg/job-requirements.json) → `postings`.
+
+### Historical 2026-10-07 cycle
+
+The 2026-10 cycle sampled 35 in-window postings (post-01 through post-41). The flagged agentic-AI governance signal crossed the 30 percent threshold (11/35 = 0.31) and the cycle added a single exercise (`exercise-07-agentic-ai-governance-operating-slice`) inside `mod-102-running-the-program` as the pre-planned incremental extension — no new module. See prior rows in `requirement_themes[].notes_2026_10` and `emerging_themes[].frequency_2026_10` in `.aicg/job-requirements.json`.
+
+### Historical 2026-09-07 cycle
+
+The 2026-09 cycle was the first live posting pass. It sampled 31 in-window postings (post-01 through post-31) and validated all 13 existing requirement themes. No curriculum additions. The agentic-AI governance signal (0.26) and shadow-AI signal (0.10) both fell below the 30 percent threshold and were flagged for next-cycle re-verification.
 
 ## Historical status (pre-2026-09 bootstrap — retained for context)
 
@@ -55,23 +63,23 @@ Every requirement below cites at least one such reference, and every requirement
 
 ## Requirement themes → curriculum ownership
 
-The table below lists each requirement theme, its planned owner per the level hierarchy, and the curriculum coverage path. **Freq** is the fraction of the 31 in-window postings that explicitly reference the theme (see `.aicg/job-requirements.json` → `requirement_themes[].evidence_post_ids` for the per-theme posting map).
+The table below lists each requirement theme, its planned owner per the level hierarchy, and the curriculum coverage path. **Freq** is the fraction of the 32 in-window postings that explicitly reference the theme this cycle (see `.aicg/job-requirements.json` → `requirement_themes[].evidence_post_ids` for the per-theme posting map; `notes_2026_12` fields capture cycle-over-cycle deltas).
 
 | # | Theme | Freq | Owner role | Coverage |
 |---|---|---|---|---|
-| 1 | Leadership-scope fluency with the AI-governance function's mandate — NIST AI RMF GOVERN function, ISO/IEC 38507 (governance implications of AI), IIA Three Lines Model, ISACA COBIT 2019, NIST CSF 2.0 GOVERN function; positioning the AI-governance function against CRO / CCO / CPO / CAE / GC / CISO / CIO / CTO / CDO / CCO / CAIO scopes | 0.87 | `head-of-ai-governance` (this) | [`mod-101-role-scope-and-leadership-shape`](lessons/mod-101-role-scope-and-leadership-shape) |
-| 2 | Running the program the senior-ai-governance-architect (level 50) designed — chairing the governance council + committee cadences, owning the ISO/IEC 42001 AIMS operating calendar, running the enterprise AI risk register at portfolio cadence, leading the third-party-audit interface, running annual maturity assessments, owning the AI system inventory and AI supply-chain evidence discipline at program scope | 0.81 | `head-of-ai-governance` | [`mod-102-running-the-program`](lessons/mod-102-running-the-program) |
-| 3 | Board, audit-committee, risk-committee, and technology-committee AI-risk reporting — heat maps, KRI dashboards, incident-summary decks, portfolio risk-appetite tracking, regulator-engagement summary, third-party-vendor status; using IoD + NACD reference shapes; coordinated with CRO / CAE / GC / CISO on report content | 0.55 | `head-of-ai-governance` | [`mod-103-board-and-audit-committee-reporting`](lessons/mod-103-board-and-audit-committee-reporting) |
-| 4 | Direct regulator engagement — EU AI Office + EU AI Board + national CAs (EU AI Act Chapter VII), US AISI + AISIC + UK AISI, sector regulators (Fed / OCC / FDIC / OSFI / NAIC / FDA / MHRA / EMA / EEOC / FTC / CFPB / HHS OCR / CPPA / Colorado AG / state AGs / UK ICO / CISA + NCSC); EU AI Act Article 72 post-market monitoring + Article 73 serious-incident filing at leadership scope; regulator exam coordination; public-consultation submissions | 0.65 | `head-of-ai-governance` | [`mod-104-regulator-engagement`](lessons/mod-104-regulator-engagement) |
-| 5 | Enterprise regulatory-change management leadership — horizon-scanning at portfolio scope, interpretation-and-prioritisation workflow, enterprise change-management plans, coordination between senior-ai-governance-architect (level 50, delivers updated crosswalk) and product / engineering / legal / procurement / HR / communications | 0.58 | `head-of-ai-governance` | [`mod-105-regulatory-change-management`](lessons/mod-105-regulatory-change-management) |
-| 6 | External positioning and voluntary-code sign-on leadership — EU AI Office GPAI Code of Practice, G7 Hiroshima Code, White House Voluntary AI Commitments, Frontier Model Forum charter, Partnership on AI, MLCommons AI Safety, AISIC; leadership-scope standards-body participation (ISO/IEC JTC 1/SC 42, CEN-CENELEC JTC 21, IEEE 7000-series, NIST public workshops, OECD.AI); public trust posture; media strategy in coordination with Communications | 0.10 | `head-of-ai-governance` | [`mod-106-external-positioning-and-voluntary-codes`](lessons/mod-106-external-positioning-and-voluntary-codes) |
-| 7 | Program measurement and maturity leadership — KRI / KPI portfolio at enterprise scope, maturity-model authorship informed by NIST AI RMF Playbook + ISO/IEC 42001 + IAPP AIGP body-of-knowledge + MLCommons AI Safety + ForHumanity IAAIS; annual maturity assessment; ROI reporting to CFO; program-cost management | 0.55 | `head-of-ai-governance` | [`mod-107-program-measurement-and-maturity`](lessons/mod-107-program-measurement-and-maturity) |
-| 8 | Leading the governance function as a people leader — multi-year hiring plan across ai-governance-analyst (15) → ai-risk-engineer (25) → ai-evaluation-engineer (35) → senior-ai-governance-architect (50) → head-of-ai-governance (60); coaching, career-pathing, retention; second-line independence management (in tension with first-line product); coordination with CAE on third-line audit under the IIA Global Internal Audit Standards (2024, effective 2025-01-09; replaced the former IPPF); leadership-scope vendor management at CxO scope | 0.68 | `head-of-ai-governance` | [`mod-108-leading-the-governance-function`](lessons/mod-108-leading-the-governance-function) |
-| 9 | Cross-enterprise leadership and CxO coordination — CISO, CIO / CTO, CDO, CPO / DPO, CRO, CAE, CFO, GC, CHRO, Chief Compliance Officer, Chief Communications Officer; chairing the AI governance council; managing conflicts with product owners over stop-shipping decisions | 0.94 | `head-of-ai-governance` | [`mod-109-cross-enterprise-leadership`](lessons/mod-109-cross-enterprise-leadership) |
-| 10 | AI-incident response leadership at enterprise level — coordinating with SOC + DFIR + Communications + Legal + Regulator Relations + Board; EU AI Act Article 73 filing at leadership scope; US federal / state / sector equivalent serious-incident disclosure; post-incident learning cycle at program scope; calibration against AIID / OECD.AI / MIT AI Risk Repository | 0.29 | `head-of-ai-governance` | [`mod-110-incident-leadership`](lessons/mod-110-incident-leadership) |
-| 11 | Sector program leadership — banking (Fed / OCC / FDIC / OSFI exam coordination on AI/ML MRM), insurance (NAIC + state DOI), health (FDA + HHS OCR + medical staff), pharma (FDA + MHRA + EMA + PMDA submission leadership), public sector / federal contractor (OMB M-25-21 CAIO designation, AI Governance Board, IG relations, CAIO Council), frontier lab (RSP / Preparedness / FSF program leadership + White House + AISI), critical infrastructure (CISA + NCSC + ENISA) | 0.87 | `head-of-ai-governance` | [`mod-111-sector-program-leadership`](lessons/mod-111-sector-program-leadership) |
-| 12 | Certifications, career paths in and out of role, community-leadership scope — IAPP AIGP (near-universal), ISO/IEC 42001 LI/LA, IAPP CIPP / CIPM / CIPT, ISACA CISM / CGEIT / CRISC, IIA CIA, ForHumanity Fellow, BABL AI Fellow; career paths from senior-ai-governance-architect (50), Head of MRM (banking), Chief Compliance / Privacy / Audit; career paths out to Chief AI Officer (70), cross-functional CxO, board / NED, public-sector CAIO, industry-body chair; community-leadership at standards / working-group chair scope | 0.32 | `head-of-ai-governance` | [`mod-112-certifications-career-path-community-leadership`](lessons/mod-112-certifications-career-path-community-leadership) |
-| 13 | AI-governance function budget, vendor P&L (GRC-for-AI + AI-observability + AI-runtime security + assurance), multi-year investment case to CFO / CEO / audit committee; ROI modelling (avoided-loss, deal-enablement, trust-margin, transformation); coordination with Chief AI Officer (level 70) on the enterprise-wide AI budget envelope | 0.35 | `head-of-ai-governance` | [`mod-113-budget-vendor-p-and-l-and-investment-case`](lessons/mod-113-budget-vendor-p-and-l-and-investment-case) |
+| 1 | Leadership-scope fluency with the AI-governance function's mandate — NIST AI RMF GOVERN function, ISO/IEC 38507 (governance implications of AI), IIA Three Lines Model, ISACA COBIT 2019, NIST CSF 2.0 GOVERN function; positioning the AI-governance function against CRO / CCO / CPO / CAE / GC / CISO / CIO / CTO / CDO / CCO / CAIO scopes | 0.88 | `head-of-ai-governance` (this) | [`mod-101-role-scope-and-leadership-shape`](lessons/mod-101-role-scope-and-leadership-shape) |
+| 2 | Running the program the senior-ai-governance-architect (level 50) designed — chairing the governance council + committee cadences, owning the ISO/IEC 42001 AIMS operating calendar, running the enterprise AI risk register at portfolio cadence, leading the third-party-audit interface, running annual maturity assessments, owning the AI system inventory and AI supply-chain evidence discipline at program scope (including the agentic-AI operating slice added in 2026-10) | 0.81 | `head-of-ai-governance` | [`mod-102-running-the-program`](lessons/mod-102-running-the-program) |
+| 3 | Board, audit-committee, risk-committee, and technology-committee AI-risk reporting — heat maps, KRI dashboards, incident-summary decks, portfolio risk-appetite tracking, regulator-engagement summary, third-party-vendor status; using IoD + NACD reference shapes; coordinated with CRO / CAE / GC / CISO on report content | 0.56 | `head-of-ai-governance` | [`mod-103-board-and-audit-committee-reporting`](lessons/mod-103-board-and-audit-committee-reporting) |
+| 4 | Direct regulator engagement — EU AI Office + EU AI Board + national CAs (EU AI Act Chapter VII), US AISI + AISIC + UK AISI, sector regulators (Fed / OCC / FDIC / OSFI / NAIC / FDA / MHRA / EMA / EEOC / FTC / CFPB / HHS OCR / CPPA / Colorado AG / state AGs / UK ICO / CISA + NCSC); EU AI Act Article 72 post-market monitoring + Article 73 serious-incident filing at leadership scope; regulator exam coordination; public-consultation submissions | 0.69 | `head-of-ai-governance` | [`mod-104-regulator-engagement`](lessons/mod-104-regulator-engagement) |
+| 5 | Enterprise regulatory-change management leadership — horizon-scanning at portfolio scope, interpretation-and-prioritisation workflow, enterprise change-management plans, coordination between senior-ai-governance-architect (level 50, delivers updated crosswalk) and product / engineering / legal / procurement / HR / communications | 0.59 | `head-of-ai-governance` | [`mod-105-regulatory-change-management`](lessons/mod-105-regulatory-change-management) |
+| 6 | External positioning and voluntary-code sign-on leadership — EU AI Office GPAI Code of Practice, G7 Hiroshima Code, White House Voluntary AI Commitments, Frontier Model Forum charter, Partnership on AI, MLCommons AI Safety, AISIC; leadership-scope standards-body participation (ISO/IEC JTC 1/SC 42, CEN-CENELEC JTC 21, IEEE 7000-series, NIST public workshops, OECD.AI); public trust posture; media strategy in coordination with Communications | 0.13 | `head-of-ai-governance` | [`mod-106-external-positioning-and-voluntary-codes`](lessons/mod-106-external-positioning-and-voluntary-codes) |
+| 7 | Program measurement and maturity leadership — KRI / KPI portfolio at enterprise scope, maturity-model authorship informed by NIST AI RMF Playbook + ISO/IEC 42001 + IAPP AIGP body-of-knowledge + MLCommons AI Safety + ForHumanity IAAIS; annual maturity assessment; ROI reporting to CFO; program-cost management | 0.63 | `head-of-ai-governance` | [`mod-107-program-measurement-and-maturity`](lessons/mod-107-program-measurement-and-maturity) |
+| 8 | Leading the governance function as a people leader — multi-year hiring plan across ai-governance-analyst (15) → ai-risk-engineer (25) → ai-evaluation-engineer (35) → senior-ai-governance-architect (50) → head-of-ai-governance (60); coaching, career-pathing, retention; second-line independence management (in tension with first-line product); coordination with CAE on third-line audit under the IIA Global Internal Audit Standards (2024, effective 2025-01-09; replaced the former IPPF); leadership-scope vendor management at CxO scope | 0.69 | `head-of-ai-governance` | [`mod-108-leading-the-governance-function`](lessons/mod-108-leading-the-governance-function) |
+| 9 | Cross-enterprise leadership and CxO coordination — CISO, CIO / CTO, CDO, CPO / DPO, CRO, CAE, CFO, GC, CHRO, Chief Compliance Officer, Chief Communications Officer; chairing the AI governance council; managing conflicts with product owners over stop-shipping decisions | 0.97 | `head-of-ai-governance` | [`mod-109-cross-enterprise-leadership`](lessons/mod-109-cross-enterprise-leadership) |
+| 10 | AI-incident response leadership at enterprise level — coordinating with SOC + DFIR + Communications + Legal + Regulator Relations + Board; EU AI Act Article 73 filing at leadership scope; US federal / state / sector equivalent serious-incident disclosure; post-incident learning cycle at program scope; calibration against AIID / OECD.AI / MIT AI Risk Repository | 0.31 | `head-of-ai-governance` | [`mod-110-incident-leadership`](lessons/mod-110-incident-leadership) |
+| 11 | Sector program leadership — banking (Fed / OCC / FDIC / OSFI exam coordination on AI/ML MRM), insurance (NAIC + state DOI), health (FDA + HHS OCR + medical staff), pharma (FDA + MHRA + EMA + PMDA submission leadership), public sector / federal contractor (OMB M-25-21 CAIO designation, AI Governance Board, IG relations, CAIO Council), frontier lab (RSP / Preparedness / FSF program leadership + White House + AISI), critical infrastructure (CISA + NCSC + ENISA), big-tech responsible-AI practice (Microsoft Office of RAI / Google Public Sector pattern) | 0.94 | `head-of-ai-governance` | [`mod-111-sector-program-leadership`](lessons/mod-111-sector-program-leadership) |
+| 12 | Certifications, career paths in and out of role, community-leadership scope — IAPP AIGP (near-universal), ISO/IEC 42001 LI/LA, IAPP CIPP / CIPM / CIPT, ISACA CISM / CGEIT / CRISC, IIA CIA, ForHumanity Fellow, BABL AI Fellow; career paths from senior-ai-governance-architect (50), Head of MRM (banking), Chief Compliance / Privacy / Audit; career paths out to Chief AI Officer (70), cross-functional CxO, board / NED, public-sector CAIO, industry-body chair; community-leadership at standards / working-group chair scope | 0.31 | `head-of-ai-governance` | [`mod-112-certifications-career-path-community-leadership`](lessons/mod-112-certifications-career-path-community-leadership) |
+| 13 | AI-governance function budget, vendor P&L (GRC-for-AI + AI-observability + AI-runtime security + assurance), multi-year investment case to CFO / CEO / audit committee; ROI modelling (avoided-loss, deal-enablement, trust-margin, transformation); coordination with Chief AI Officer (level 70) on the enterprise-wide AI budget envelope | 0.38 | `head-of-ai-governance` | [`mod-113-budget-vendor-p-and-l-and-investment-case`](lessons/mod-113-budget-vendor-p-and-l-and-investment-case) |
 | 14 | Architecture consumption — reading senior-ai-governance-architect (level 50) deliverables (control library, policy taxonomy, cross-jurisdiction crosswalk, AIMS, risk taxonomy, assurance architecture, evidence architecture, third-party program, post-market surveillance, GRC-for-AI reference architecture, operating model, sector blueprints) at sponsor-and-defend depth | n/a (linked-out) | `senior-ai-governance-architect` (level 50) | Assumed as prerequisite; linked out to [`senior-ai-governance-architect-learning`](https://github.com/ai-governance-curriculum/senior-ai-governance-architect-learning); head consumes at review-and-sponsor depth |
 | 15 | Release-assurance / audit-trail / regulator-facing methodology depth | n/a (linked-out) | `ai-evaluation-engineer` (level 35, Governance family) | Head consumes at sign-off depth; peer executes; linked out to [`ai-evaluation-engineer-learning`](https://github.com/ai-governance-curriculum/ai-evaluation-engineer-learning) |
 | 16 | Hands-on AI risk engineering (harm-model authoring, red-team / adversarial-ML / fairness / privacy / guardrail engineering, quantification, MRM engineering, incident RCA) | n/a (linked-out) | `ai-risk-engineer` (level 25) | Head sponsors and challenges; engineer builds; linked out to [`ai-risk-engineer-learning`](https://github.com/ai-governance-curriculum/ai-risk-engineer-learning) |
@@ -87,50 +95,52 @@ The table below lists each requirement theme, its planned owner per the level hi
 
 ## Posting evidence
 
-31 in-window postings sampled 2026-06-09 → 2026-09-07 (target ≥ 25). Full per-posting detail — verbatim required-bullet lists, preferred-bullet lists, and representative quotes — lives in [`.aicg/job-requirements.json`](.aicg/job-requirements.json) → `postings`. The table below is a summary index.
+32 in-window postings sampled 2026-09-11 → 2026-12-10 (target ≥ 25). Full per-posting detail — verbatim quotes, salary bands, reporting lines, and notes — lives in [`.aicg/job-requirements.json`](.aicg/job-requirements.json) → `postings`. Postings `post-01` through `post-31` are retained in the raw JSON for historical reference but fell out of window this cycle (see `postings_out_of_window_this_cycle`). The summary index below covers only the in-window sample.
 
 | ID | Employer | Title | Location | Date posted | Reporting line | Salary (verbatim) |
 |---|---|---|---|---|---|---|
-| post-01 | Guardian Life | Head of AI Governance | New York, NY | 2026-07-27 | Not specified | $152,290-$250,195 |
-| post-02 | State Street | Global Head of Data & AI Governance & Oversight, SVP | Boston, MA | 2026-08-31 | SVP (second line) | $225,000-$337,500 |
-| post-03 | Thomson Reuters | Vice President, Responsible AI | New York, NY | 2026-06-16 | Global Chief Data Analytics Officer | not published |
-| post-04 | Florida Blue | Director AI Governance & Business Integration | US | 2026-08-11 | Not specified | $136,000-$221,000 |
-| post-05 | KLA | Director, AI Governance Attorney | Milpitas, CA / Ann Arbor, MI | 2026-07-27 | Legal function | $207,300-$362,800 |
-| post-06 | RTX Corporation | Associate Director: PST AI Governance Lead | Jacksonville, FL (Remote) | 2026-06-25 | Not specified (A&D program) | $157,000-$299,000 |
-| post-07 | AKASA | Director, Compliance & AI Governance | South San Francisco, CA | 2026-08-17 | Not specified | not published |
-| post-08 | Vantage Data Centers | Cybersecurity AI Risk and Governance Director, Global | Denver, CO (Remote) | 2026-07-27 | CISO (implied) | $195,000-$210,000 |
-| post-09 | LPL Financial | VP, AI Governance & Responsible AI | New York, NY | est. 2026-06 | SVP Data Gov & Responsible AI | $135,960-$226,600 |
-| post-10 | Moody's | SVP - Technology & AI Risk Management | New York, NY | 2026-07-08 | Second-line senior risk | $198,300-$287,550 |
-| post-11 | Bloomberg | AI Governance & Risk Strategy Lead | New York, NY | est. 2026-08 | Not specified | $185,000-$245,000 |
-| post-12 | HMRC (UK Government) | Deputy Director, Head of AI Assurance (SCS1) | Manchester / Lancashire, UK | 2026-08-12 | Chief AI Officer | £86,000-£110,000 |
-| post-13 | Defra (UK Government) | Head of Responsible AI and Assurance (G6) | UK (SC clearance) | est. 2026-07 | Digital, Data, Innovation and AI | not published |
-| post-14 | MetLife | Director, AI Risk Management | New York, NY | est. 2026-08 | Responsible Use of AI governance | $128,800-$171,700 |
-| post-15 | Wells Fargo | AI Governance Senior Lead Business Execution Consultant | Charlotte, NC | 2026-08-06 | Not specified | $139,000-$260,000 |
-| post-16 | Digital Asset | Director, AI Security & Governance | New York, NY / Zurich, CH | est. 2026-09 | CISO | $230,000-$290,000 |
-| post-17 | General Dynamics Mission Systems | Director, IT Governance, Risk, Compliance & AI | Scottsdale, AZ | est. 2026-08 | CDAIO | $201,481-$218,009 |
-| post-18 | Clifford Chance | Head of AI and Technology Risk | London, UK | est. 2026-06 | Executive Risk Committee / Board | not published |
-| post-19 | BMO (Bank of Montreal) | Head, Responsible AI & Governance | Toronto, ON | est. 2026-08 | Chief AI & Quantum Officer | not published |
-| post-20 | RBC | Senior Director, Responsible AI | Toronto, ON | 2026-07-23 | Second line: Audit / Compliance / Legal / Risk | not published |
-| post-21 | RBC | Senior Director, AI Risk Governance & Reporting | Toronto, ON | est. 2026-07 | Second line: Audit / Compliance / Legal / Risk | not published |
-| post-22 | Elevance Health | Sr. Director, Responsible AI Lead | Atlanta, GA | est. 2026-07 | Not specified | not published |
-| post-23 | Cadent | Director, Data & AI Governance | New York, NY | est. 2026-09 | Chief Data Officer | $180,000-$210,000 |
-| post-24 | Acosta Group | Director, AI Governance Risk & Responsible AI | Lewisville, TX | est. 2026-08 | Not specified | not published |
-| post-25 | Simpson Thacher & Bartlett LLP | Director, AI Governance & Risk | New York, NY | est. 2026-08 | Chief Risk Officer | $325,000-$375,000 |
-| post-26 | BECU | AI Governance, Risk & Compliance (GRC) Director | Tukwila, WA | est. 2026-09 | Not specified | $146,600-$273,000 |
-| post-27 | Bupa | Head of AI Governance | London / Staines / Brighton / Salford / Leeds, UK | est. 2026-06 | Chairs High-Risk AI Committee | £70,100-£100,000 + 10% bonus |
-| post-28 | M&G Prudential | Head of AI Governance | London, UK | est. 2026-08 | Not specified (Group Data & AI) | not published |
-| post-29 | JPMorgan Chase | Risk Management - AI Governance - Model Risk - Executive Director | New York, NY | est. 2026-07 | Model Risk Governance & Review (CRO function) | not published |
-| post-30 | Novartis | Director, Responsible AI | East Hanover, NJ | est. 2026-07 | Executive Director, AI and Innovation Product Strategy | $168,000-$312,000 (base) |
-| post-31 | General Dynamics | Director, Agentic AI Governance | Chantilly, VA (Remote) | est. 2026-08 | Not specified (defense) | not published |
+| post-32 | Humana | Associate Vice President, Model & AI Governance | Remote nationwide (DC/NYC/Louisville pref.) | est. 2026-09-25 | Chief Audit & Risk Officer | $189,400-$260,500 + bonus |
+| post-33 | TD Securities (TD Bank) | Director, AI Governance, TDS Governance & Control | New York, NY | est. 2026-09-30 | TDS AI Office | $170,000-$225,000 |
+| post-34 | Vertex Pharmaceuticals | Director, AI Governance & Policy | Boston, MA (in-person) | est. 2026-10-25 | Enterprise AI Governance program | $184,000-$276,000 + bonus + equity |
+| post-35 | The Hartford | Director of Responsible AI | Hartford, CT / Chicago, IL (Hybrid/Remote) | refreshed 2026-11-19 | AI Governance function | $144,000-$216,000 |
+| post-36 | Verizon | Associate Director, Responsible AI | Irving, TX / Basking Ridge, NJ (Hybrid) | est. 2026-09-20 | Not specified | $126,000-$242,000 |
+| post-37 | Capital One | Sr. Director, Data, Models, and AI Risk Management (Retail Bank) | McLean, VA / Richmond, VA | 2026-10-01 | Head of Tech, Cyber, and Data Risk (Retail Bank) | McLean $269,600-$307,700; Richmond $245,100-$279,800 |
+| post-38 | AstraZeneca | Senior Director, Head of Data & AI Risk Management | London, UK | 2026-10-08 | Enterprise Data & AI Trust and Assurance | not published |
+| post-39 | Aviva | Head of Governance, Risk and Assurance – Artificial Intelligence | Bristol / York / Norwich / London, UK | est. 2026-10 | ExCo-level | £100k-£130k (national) / £130k-£160k (London) |
+| post-40 | EXL (ExlService Holdings) | VP, Head of Responsible AI | New York, NY (remote option) | 2026-10-05 | Jointly to CIO + General Counsel | $205,000-$275,000 + bonus |
+| post-41 | DeepHealth (RadNet) | Director of AI Governance | 4 EU locations | est. 2026-09-14 | Quality, Regulatory, and Compliance | €115k-€130k (EU) / €100k-€110k (FR) / $100k-$130k USD |
+| post-42 | American Express | Vice President, Responsible AI | New York, NY | est. 2026-10 | Not specified | $176,750-$282,000 |
+| post-43 | NVIDIA | AI Governance Lead - Finance | Santa Clara, CA | est. 2026-11-25 | Finance AI function | not published |
+| post-44 | Commonwealth of Pennsylvania | AI Governance Lead (IT Executive 2) | Dauphin County, PA | 2026-11-24 | PA Executive Office | $102,788-$156,167 |
+| post-45 | Charles Schwab | Director, Head of AI Risk Governance | Southlake, TX | est. 2026-09-15 | CRO function (MRM-adjacent) | $121,400-$269,900 |
+| post-46 | BNY (Bank of New York Mellon) | Director, Artificial Intelligence Risk Management | New York, NY / Pittsburgh, PA | est. 2026-10 | Technology Risk (second-line) | not published |
+| post-47 | Janus Henderson | Executive Director, AI Risk & Governance | New York, NY (Hybrid) | est. 2026-10 | CRO / Head of Enterprise Risk | $180,000-$250,000 |
+| post-48 | Regeneron Pharmaceuticals | Executive Director, Responsible AI & Enterprise Governance | Tarrytown, NY (Tri-State) | est. 2026-10 | Enterprise Governance | not published |
+| post-49 | Hewlett Packard Enterprise | Director of AI Governance | Spring/Plano TX, Reston VA, San Jose CA | est. 2026-10 | Not specified | not published |
+| post-50 | RELX (Elsevier) | AI Governance Director, Data Science | UK / Netherlands | 2026-10-06 | Data Science leadership | not published |
+| post-51 | OKX | Director, Model Risk - AI & Fraud | San Jose, CA (APAC-HQ crypto) | 2026-11-17 | Model Risk (second-line) | not published |
+| post-52 | Cardinal Health | Director, AI & Emerging Technology Risk | Remote (Ohio HQ) | 2026-11-28 | CISO / Enterprise Cyber-Risk | not published |
+| post-53 | Liberty Blume | AI Assurance Lead | London Kings Cross, UK (Hybrid) | 2026-10-03 | Finance / shared services | not published |
+| post-54 | LPL Financial | Vice President II, AI Risk and Governance | New York, NY (In-Office) | 2026-10-29 | Not specified (SVP Data Gov & RAI implied) | $137,093-$228,454 |
+| post-55 | BNY | Vice President, AI Risk | New York, NY / Pittsburgh, PA | 2026-09-28 | Technology Risk Management | not published |
+| post-56 | PJT Partners | Vice President - Technology, AI Security & Risk Manager | New York, NY | 2026-10-14 | CTO / Head of Technology | not published |
+| post-57 | Standard Chartered | Managing Director, Global Head, AI Risk & Governance | London / Singapore / Hong Kong | est. 2026-10 | Group CRO / Group MRM | not published |
+| post-58 | JPMorgan Chase | Head of AI Ethics & Fairness | New York, NY / Jersey City, NJ | est. 2026-10 | Model Risk Governance & Review (CRO function) | not published |
+| post-59 | The Mutual Group | Sr. Director, AI & Technology Risk Governance | US (Insurance HQ) | est. 2026-10 | Enterprise Risk / Second-line | not published |
+| post-60 | Microsoft | Director - Responsible AI (Office of Responsible AI) | Redmond, WA / Remote (US) | est. 2026-10 | Office of Responsible AI (VP Trusted Technology Group) | not published |
+| post-61 | Google | Head of Responsible AI, Public Sector | Reston, VA | est. 2026-10 | Google Public Sector leadership | not published |
+| post-62 | Mott MacDonald | Responsible AI & Governance Lead | Birmingham, UK (Hybrid) | est. 2026-11 | Chief Digital & AI function | not published |
+| post-63 | AstraZeneca | Director, Data & AI Risk Management | London, UK | est. 2026-11 | Enterprise Data & AI Trust and Assurance (below post-38 Sr Dir Head) | not published |
 
 ### Sources fanned across this cycle
 
-- **ATS aggregators** — `boards.greenhouse.io`, `jobs.lever.co`, `jobs.ashbyhq.com`, `app.workable.com`, `myworkdayjobs.com`, `smartrecruiters.com`, `builtin.com`, `builtinnyc.com`, `dice.com`, `theladders.com`, `ziprecruiter.com`, `linkedin.com/jobs`.
-- **Enterprise regulated-industry AI-governance leadership teams** — hits from JPMorgan Chase (MRGR AI Governance ED), Wells Fargo (AI Governance Sr Lead), State Street (Global Head Data & AI Gov SVP), Moody's (SVP Tech & AI Risk Mgmt), Bloomberg (AI Gov & Risk Strategy Lead), LPL Financial (VP AI Gov), Guardian Life, Florida Blue, MetLife, Elevance Health, Novartis, BMO, RBC (×2), BECU, Bupa, M&G Prudential.
-- **Frontier-lab responsible-AI leadership** — no Head-of-shaped, non-research-scientist frontier-lab postings were captured in-window (OpenAI + Anthropic RSP + Preparedness leads are research-scientist-shaped and belong to `agentic-safety-engineer` (level 40) or an ML-research track — see filter list).
-- **AI-governance-tooling employers** — no Head-of-shaped internal-governance-leadership postings from Credo AI / Holistic AI / Fairly / ModelOp / Robust Intelligence / etc. captured in-window (their governance-leadership hires this window trended solutions-engineer, not Head-of).
+- **ATS aggregators** — `boards.greenhouse.io`, `jobs.lever.co`, `jobs.ashbyhq.com`, `app.workable.com`, `myworkdayjobs.com` (NVIDIA, The Hartford, Vertex, TD, Kyndryl, Regeneron, AstraZeneca, Capital One, RELX), `smartrecruiters.com`, `builtin.com`, `builtinnyc.com`, `dice.com`, `theladders.com`, `ziprecruiter.com`, `simplify.jobs`, `freehire.me`, `zapply.jobs`, `linkedin.com/jobs`, `complyapply.com`, `ai-governance-jobs.com`, `tallo.com`, `jobright.ai`, `brokerhunter.com`, `careerconnect.amstat.org`, `totaljobs.com`, `accaglobal.com`, `aihiringboard.com`, `jointhehartford.com`, `jobs.standardchartered.com`.
+- **US big-tech responsible-AI leadership** — new in-sample this cycle: Microsoft Office of Responsible AI Director; NVIDIA AI Governance Lead - Finance; Google Head of Responsible AI Public Sector; Hewlett Packard Enterprise Director of AI Governance.
+- **Enterprise regulated-industry AI-governance leadership teams** — carryovers (Humana, TD Securities, Vertex, Hartford, Verizon, Capital One, AstraZeneca × 2, Aviva, EXL, DeepHealth) plus new (AMEX, Charles Schwab, BNY × 2, Janus Henderson, Regeneron, Cardinal Health, LPL VP II, PJT Partners, Standard Chartered, JPMC Head of Ethics, Mutual Group, RELX, OKX, Mott MacDonald, Liberty Blume).
+- **Frontier-lab responsible-AI leadership** — no Head-of-shaped, non-research-scientist frontier-lab postings were captured in-window this cycle (OpenAI + Anthropic RSP + Preparedness leads remain research-scientist-shaped and belong to `agentic-safety-engineer` (level 40) or an ML-research track — see filter list).
+- **AI-governance-tooling employers** — no Head-of-shaped internal-governance-leadership postings from Credo AI / Holistic AI / Fairly / ModelOp / Robust Intelligence / etc. captured in-window (their governance-leadership hires this window continued to trend solutions-engineer, not Head-of).
 - **Audit / assurance firms** — no Head-of-shaped Deloitte / EY / PwC / KPMG / Accenture Responsible AI leadership captured in-window with published requirements (several client-facing partner roles surfaced but were filtered as sales-shaped rather than program-lead-shaped).
-- **Public sector / civil-society** — hits from UK HMRC and UK Defra; no in-window NIST / US AISI / EU AI Office / Federal Chief AI Officer postings captured (federal CAIO offices were established under OMB M-25-21 but did not have public postings in this window).
+- **US state public sector** — Commonwealth of Pennsylvania AI Governance Lead ITE2 is the first US state public-sector Head-of equivalent captured in-window across the three cycles sampled so far.
 - **Executive search** — Spencer Stuart, Egon Zehnder, Russell Reynolds, Heidrick, Korn Ferry AI-leadership retained-search descriptions were probed but not published as job postings; they are structural rather than posting evidence.
 
 ### Filters applied
@@ -150,50 +160,60 @@ The table below lists each requirement theme, its planned owner per the level hi
 
 ### Search-coverage caveats
 
-- LinkedIn detail pages consistently returned 403 to WebFetch; compensated with search-result snippets and aggregator summaries.
-- Deloitte apply portal, UK Women-in-Tech pages, Indeed UK, and some Workday portals returned 403/500; compensated where possible.
-- BMO Head, Responsible AI & Governance URL returned 410 Gone during detail capture — the posting appeared in search results as of 2026-09-07 and detail was captured from cache, but the URL may be stale.
-- EU non-UK sample is thin (only 1 in-window primary-EU Head-shaped posting with published salary). Salary aggregation for EU could not be computed.
-- APAC sample is empty for published-salary Head-shaped postings this window.
+- LinkedIn detail pages consistently returned 403 to WebFetch; compensated with search-result snippets and aggregator mirrors (simplify.jobs, zapply, freehire, builtin, tallo).
+- Workday ATS portals (Regeneron, Charles Schwab, AstraZeneca × 2, The Hartford, NVIDIA, Kyndryl, Humana per cache) frequently returned empty or 403 responses; compensated via cached aggregator mirrors and search-snippet capture.
+- Standard Chartered Managing Director, Global Head of AI Risk & Governance URL returned "not available at this time" when verified directly on 2026-12-10 — retained in-sample on multiple cached aggregator mirrors from October/November 2026 but flagged for re-verification next cycle.
+- Elevance Health Staff VP Enterprise AI Governance URL returned HTTP 410 Gone during detail capture — posting closed on 2026-09-26 per prior-cycle evidence and excluded.
+- EU non-UK sample is thin — DeepHealth (health sector) remains the only in-window primary-EU posting with a published salary band; no new EU-side band disclosed this cycle.
+- APAC sample is still thin — OKX is the only APAC-headquartered employer in-window and the posting is for the US (San Jose) office. No published-salary primary-APAC Head-of posting captured.
 
-## Reporting-line distribution (2026-09 cycle)
+## Reporting-line distribution (2026-12 cycle)
 
-Reporting line was disclosed in only 58% of in-window postings — itself a finding. Distribution among the disclosed set:
+Reporting line was disclosed in 56% of in-window postings (14 of 32 did not specify). Distribution among the disclosed set:
 
 | Reporting parent | Postings | Notes |
 |---|---:|---|
-| CDO / CDAO / CDAIO | 6 | Modal parent when the enterprise treats AI governance as a data-and-analytics enablement second line |
-| CRO / Chief Compliance / second-line Risk & Compliance | 6 | Modal parent in regulated financial services (JPMorgan MRGR, RBC ×2, Simpson Thacher CRO) |
-| Chief AI Officer (or Chief AI & Quantum) | 3 | BMO Head → CAI&QO; HMRC Head of AI Assurance → CAIO; Novartis Dir → ED, AI and Innovation Product Strategy |
-| CISO | 2 | Vantage Data Centers Cybersecurity AI Director; Digital Asset Dir AI Security & Governance |
-| Board / Executive Risk Committee | 1 | Clifford Chance Head of AI & Technology Risk |
-| GC / Legal | 1 | KLA Director, AI Governance Attorney (technically CLO-scope) |
-| CFO / CIO / CTO / CEO direct / audit-committee direct | 0 | Essentially absent from published bands |
-| Not specified | 13 | 42% of the sample |
+| CRO / Chief Compliance / second-line Risk & Compliance | 8 | Dominant parent in regulated financial services this cycle (Charles Schwab, BNY ×2, Janus Henderson, LPL VP II, Standard Chartered Global Head, The Mutual Group, JPMC MRGR Head of Ethics) |
+| Function-embedded Office of RAI / Finance / Public Sector | 3 | New cycle-pattern: Microsoft Office of RAI (reports to VP Trusted Technology Group), NVIDIA (Finance AI function), Google (Google Public Sector leadership) |
+| CDO / CDAO / CDAIO | 2 | Reduced vs. prior cycle (BMO, Cadent, HMRC, Novartis fell out of window); carryover Humana reports instead to Chief Audit & Risk Officer |
+| Enterprise Governance / Enterprise Data & AI Trust | 2 | Regeneron ED (Enterprise Governance); AstraZeneca × 2 (Enterprise Data & AI Trust and Assurance) |
+| CISO | 2 | Cardinal Health (Enterprise Cyber-Risk including AI + LLMs + PQC); PJT Partners VP Technology AI Security |
+| Chief Audit and Risk Officer | 1 | Humana AVP (independent second-line audit-and-risk) |
+| Dual CIO + General Counsel | 1 | EXL VP (co-leads AI Governance Committee) |
+| Quality / Regulatory / Compliance | 1 | DeepHealth (health-regulated — carryover) |
+| ExCo-direct | 1 | Aviva Head of GRA AI UK (carryover) |
+| CIO / CTO | 1 | PJT Partners VP Technology (CTO reporting) |
+| Chief AI Officer (or Chief AI & Quantum) | 0 | Dropped to zero this cycle — BMO, HMRC, Novartis all fell out of window |
+| GC / Legal | 0 | KLA fell out of window |
+| CFO / CEO direct / audit-committee direct | 0 | Essentially absent from published bands |
+| Not specified | 14 | 44% of the sample (up from 34% last cycle) |
 
-Curriculum implication: mod-101-role-scope-and-leadership-shape exercises around CxO boundary continue to be the highest-leverage material — the reporting boundary is not market-settled. mod-108 second-line-independence discipline continues to matter across all reporting parents.
+Curriculum implication: mod-101-role-scope-and-leadership-shape exercises around CxO boundary continue to be the highest-leverage material — the reporting boundary is not market-settled, and three new structural patterns surfaced this cycle (function-embedded Governance Lead, sector-vertical Head-of-RAI, Office of Responsible AI as parent). mod-108 second-line-independence discipline continues to matter across all reporting parents.
 
-## Emerging themes probed (2026-09 cycle)
+## Emerging themes probed (2026-12 cycle)
 
-Below-threshold emerging themes probed and their curriculum status. See [`.aicg/job-requirements.json`](.aicg/job-requirements.json) → `emerging_themes` for the underlying evidence.
+Below-threshold emerging themes probed and their curriculum status. See [`.aicg/job-requirements.json`](.aicg/job-requirements.json) → `emerging_themes` for the underlying evidence and the three-cycle frequency trend.
 
 | Emerging theme | Hits | Freq | Threshold | Decision |
 |---|---:|---:|---|---|
-| Agentic-AI governance (agent registry, decision traceability, runtime risk, tool-use control) | 8 | 0.26 | < 0.30 | **NO addition this cycle.** Trending strongly (State Street explicitly names "Data AI and Agentic AI" side-by-side; General Dynamics carved out a distinct "Director, Agentic AI Governance"). Flag for next cycle. If frequency crosses 0.30, propose either an exercise inside mod-102 or a dedicated new module. |
-| Shadow-AI detection & enterprise AI inventory | 3 | 0.10 | < 0.30 | NO addition. Already inside mod-102 AI-system-inventory scope. Flag for next cycle. |
-| EU AI Act GPAI Article 51-56 systemic-risk at leadership scope | 3 | 0.10 | < 0.30 | NO addition. Postings cite EU AI Act broadly; Article 51-56 not called out distinctly. Already covered by mod-104 and mod-105. |
-| ISO/IEC 42001 certification-audit lead as distinct workload | 3 | 0.10 | < 0.30 | NO addition. ISO 42001 appears mainly as preferred credential; audit-lead workload already inside mod-102 AIMS operating calendar. |
-| Board-level tiered-risk framework outside frontier labs (RSP / Preparedness / FSF-adjacent) | 3 | 0.10 | < 0.30 | NO addition. Already covered by mod-101 and mod-103 use-case-tiering content. |
-| Colorado AI Act / TRAIGA state-AI-act coordination | 0 | 0.00 | fails 3-post min | NO addition; retain authoritative reference for coverage completeness. |
+| Agentic-AI governance (agent registry, decision traceability, runtime risk, tool-use control, agent-of-agents topology) | 8 | 0.25 | < 0.30 | **NO change this cycle.** Softened back below threshold (2026-09: 0.26 → 2026-10: 0.31 → 2026-12: 0.25) as many prior-cycle agentic postings fell out of window. The `exercise-07-agentic-ai-governance-operating-slice` added inside mod-102 in 2026-10 REMAINS IN PLACE per the additive-only continuity-bias rule (removals are out of scope). Signal is above the 3-posting minimum and likely stabilising at 0.25-0.33; retiring the exercise after one cycle below threshold would thrash learners against a market pattern that remains clearly present. |
+| Shadow-AI detection & enterprise AI inventory | 4 | 0.13 | < 0.30 | NO addition. Signal trending upward (2026-09: 0.10 → 2026-10: 0.11 → 2026-12: 0.13) but still well below threshold. Already inside mod-102 AI-system-inventory scope. Flag for next cycle. |
+| EU AI Act GPAI Article 51-56 systemic-risk at leadership scope | 3 | 0.09 | < 0.30 | NO addition. Flat vs. prior cycle. Already covered by mod-104 and mod-105. |
+| ISO/IEC 42001 certification-audit lead as distinct workload | 6 | 0.19 | < 0.30 | NO addition. Trending upward (2026-09: 0.10 → 2026-10: 0.14 → 2026-12: 0.19 — bumped by Mott MacDonald + LPL VP II + RELX this cycle). Already inside mod-102 AIMS operating calendar. |
+| Board-level tiered-risk framework outside frontier labs | 3 | 0.09 | < 0.30 | NO addition. Flat. Already covered by mod-101 + mod-103 use-case-tiering. |
+| Dual reporting line (CIO + General Counsel) | 1 | 0.03 | < 0.30 | NO addition. KLA fell out of window; EXL alone remains in-sample. |
+| Agent registry as distinct named workload | 2 | 0.06 | fails 3-post min | NO addition. Embedded inside the mod-102 exercise-07 added in 2026-10. |
+| AI + post-quantum cryptography emerging-tech scope | 1 | 0.03 | fails 3-post min | NO addition (new probe this cycle — Cardinal Health). PQC is out-of-track regardless of frequency. |
+| AI red-team program sponsorship at leadership scope | 4 | 0.13 | < 0.30 | NO addition. Up from 2 last cycle (Verizon + EXL + Microsoft + Cardinal) but still below threshold. |
+| Colorado AI Act / TRAIGA state-AI-act coordination | 1 | 0.03 | fails 3-post min | NO addition (only EXL names it explicitly). |
 | C2PA content-provenance leadership | 0 | 0.00 | fails 3-post min | NO addition. |
 | Copyright / IP indemnification governance for GenAI | 1 | 0.03 | fails 3-post min | NO addition. |
-| Chief AI Ethics Officer distinct from CAIO | 0 | 0.00 | fails 3-post min | NO addition. |
+| Chief AI Ethics Officer distinct from CAIO | 1 | 0.03 | fails 3-post min | NO addition. JPMC Head of AI Ethics & Fairness is closest but sits inside MRGR rather than as a C-suite designation. |
 | Union / works-council coordination on AI adoption | 0 | 0.00 | fails 3-post min | NO addition. |
 | GenAI-specific board reporting cadence distinct from generic | 2 | 0.06 | fails 3-post min | NO addition. |
-| AI red-team program sponsorship at leadership scope | 1 | 0.03 | fails 3-post min | NO addition. |
 | Model deprecation / sunsetting as distinct workload | 2 | 0.06 | fails 3-post min | NO addition. |
 
-**Overall curriculum-plan decision for 2026-09:** zero additions. All 13 existing modules were validated by in-window evidence; no new theme cleared the packet's 30% frequency threshold; the closest candidate (agentic-AI governance at 0.26) is flagged for next-cycle re-verification. See [`.aicg/curriculum-plan-delta.json`](.aicg/curriculum-plan-delta.json) for the empty-additions delta and the rationale.
+**Overall curriculum-plan decision for 2026-12:** zero additions. All 13 existing modules were validated by in-window evidence; no new theme clears the packet's 30% frequency threshold; the agentic-AI exercise from 2026-10 remains in place per the additive-only continuity-bias rule. See [`.aicg/curriculum-plan-delta.json`](.aicg/curriculum-plan-delta.json) for the empty-additions delta and the rationale.
 
 ## Ownership map — quick reference
 
@@ -213,16 +233,16 @@ Use this ownership decision to keep the curriculum from drifting into peer terri
 
 ## Salary evidence
 
-22 of 31 postings published a salary band. Aggregated where n ≥ 5. Detail lives in [`.aicg/job-requirements.json`](.aicg/job-requirements.json) → `salary_summary`.
+19 of 32 postings published a salary band this cycle (59%, down from 74% last cycle). Aggregated where n ≥ 5. Detail lives in [`.aicg/job-requirements.json`](.aicg/job-requirements.json) → `salary_summary`.
 
 | Geography | n | Low (verbatim) | High (verbatim) | Notes |
 |---|---:|---|---|---|
-| US | 18 | $128,800 (MetLife Dir AI Risk Mgmt, insurance) | $375,000 (Simpson Thacher Dir AI Governance & Risk, BigLaw) | Modal US midband: Dir $150k-$260k; VP / Head / Sr Dir $180k-$310k; SVP / ED at large FIs $200k-$340k. State Street SVP $225k-$337k is the modal G-SIB SVP band. |
-| UK | 3 | £70,100 (Bupa Head of AI Governance) | £110,000 (HMRC Deputy Director, Head of AI Assurance SCS1) | UK public-sector SCS1 band ~£86k-£110k sits close to private-sector £70k-£100k Head band — UK senior-manager compression at play. |
-| EU (non-UK) | 1 | — | — | Insufficient (only Digital Asset Zurich secondary location observed with a published salary). No primary-EU Head-of postings with published salary this window. |
-| APAC | 0 | — | — | No in-window APAC Head-of posting captured with published salary. |
-| Canada | 4 | not published | not published | BMO, RBC (×2), and adjacent Canadian postings did not publish salary bands. |
+| US | 14 | $102,788 (Commonwealth of PA AI Governance Lead ITE2, state public sector) | $307,700 (Capital One Sr Director McLean, retail banking carryover) | Modal US midband this cycle: Director $150k-$260k; VP $176k-$282k (AMEX anchor); VP / Head / Sr Director $180k-$275k; Sr Director / AVP / ED at large FIs $189k-$308k. AMEX VP Responsible AI $176,750-$282,000 anchors the US VP Responsible AI band. |
+| UK | 1 | £100,000 (Aviva Head of GRA AI, national — carryover) | £160,000 (Aviva London — carryover) | AstraZeneca × 2, Standard Chartered, Mott MacDonald, Liberty Blume, RELX all did not publish UK bands this cycle. |
+| EU (non-UK) | 1 | €100,000 (DeepHealth France — carryover) | €130,000 (DeepHealth other EU — carryover) | No new primary-EU published band disclosed this cycle. Mott MacDonald Birmingham did not publish. |
+| APAC | 0 | — | — | OKX (APAC-HQ crypto) posted for San Jose CA with no published US band. No primary-APAC Head-of band captured. |
+| Canada | 0 | — | — | BMO, RBC × 2 all fell out of window this cycle; TD Securities Director AI Governance $170k-$225k (carryover) is for the NY office. |
 
-Reporting-line variance is the single largest source of comp variance for this role: postings that flag CRO / Board / Executive Risk Committee reporting cluster at the top of the US band; postings that flag CDO / CDAIO / CIO / CISO reporting cluster in the middle. Direct CEO / audit-committee reporting is essentially absent from published bands. See **Reporting-line distribution** above.
+Reporting-line variance remains the single largest source of comp variance where disclosed. The new cycle-pattern function-embedded Governance Lead (NVIDIA Finance) and Office of Responsible AI Director (Microsoft) did not publish bands, so their comp position cannot yet be aggregated. See **Reporting-line distribution** above.
 
-Level positioning holds: level-60 Head of AI Governance bands sit above the level-50 Senior AI Governance / Risk Architect band and below the level-70 Chief AI Officer band. The Simpson Thacher $325k-$375k outlier reflects a BigLaw partnership environment rather than corporate benchmarking.
+Level positioning holds: level-60 Head of AI Governance bands sit above the level-50 Senior AI Governance / Risk Architect band and below the level-70 Chief AI Officer band. The highest in-window US band this cycle is Capital One Sr Director (McLean) $269,600-$307,700 — a Sr Director tier typically treated as level-55 to 60 by job architecture. The Commonwealth of Pennsylvania ITE2 band $102,788-$156,167 is the first state-public-sector Head-of-equivalent band captured across the three cycles and sits below the lowest private-sector Director floor, consistent with the UK SCS1 vs. private-sector compression pattern observed in prior cycles.
