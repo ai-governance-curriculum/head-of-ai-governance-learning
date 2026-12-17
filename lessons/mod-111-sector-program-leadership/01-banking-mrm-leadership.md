@@ -35,16 +35,14 @@ the same definition. Read literally, that captures almost every
 supervised or unsupervised learning system a modern bank operates,
 including large-language-model-based systems where the model output
 is a probability distribution over tokens that the bank acts on. The
-US interagency posture — Federal Reserve, OCC, and FDIC — has been
-consistent since 2011 that AI/ML systems are models within the SR
-11-7 / OCC 2011-12 perimeter.
-
-<!-- needs-research: verify current Federal Reserve, OCC, and FDIC
-positioning on whether generative-AI systems used in customer-facing
-or credit-decisioning contexts are treated as models under SR 11-7 /
-OCC 2011-12, and whether any interagency statement or Q&A has been
-issued distinguishing GenAI treatment from traditional ML.
-Interagency positioning is evolving through 2025-2026. -->
+US interagency posture through 2011-2026 treated AI/ML systems as
+models within the SR 11-7 / OCC 2011-12 perimeter; the April 2026
+revised interagency guidance (Federal Reserve SR 26-2, OCC Bulletin
+2026-13, FDIC FIL-15-2026) supersedes SR 11-7 and expressly places
+generative and agentic AI outside the model-risk guidance's scope,
+while directing banks to apply risk-management and governance
+practices to those systems. Non-generative AI/ML remains inside the
+guidance.
 
 The operational consequence is that the head of AI governance is
 running an AI program inside the MRM program, not adjacent to it.
@@ -101,12 +99,6 @@ references the third-party's evaluations plus the bank's own,
 contractual audit rights and data-use restrictions are in scope, and
 concentration risk on the third-party provider is monitored.
 
-<!-- needs-research: verify current OCC Bulletin number for the
-interagency third-party risk guidance issued in June 2023 (commonly
-cited as OCC Bulletin 2023-17), and the FDIC's FIL companion; the
-interagency package was issued together but numbered separately by
-each agency. -->
-
 ### The OCC Comptroller's Handbook Model Risk Management booklet
 
 The OCC handbook's MRM booklet is the on-the-ground examiner
@@ -120,22 +112,19 @@ sits inside each control area.
 
 For a Canadian federally-regulated financial institution, OSFI
 Guideline E-23 on model risk management is the primary instrument.
-E-23 was revised and expanded in 2024-2025 to explicitly cover AI/ML
-model risk within the same framework, using the same lifecycle
-structure — model identification, development, validation,
-deployment, monitoring, and decommissioning — that E-23 has applied
-to conventional models. OSFI Guideline B-10 on third-party risk
+OSFI published the final updated Guideline E-23 on 11 September 2025
+with an effective date of 1 May 2027; the final version expressly
+extends the "model" definition to AI/ML algorithms and other data-
+driven decision-making solutions and applies to all federally
+regulated financial institutions (including insurers and foreign
+bank branches), using the same lifecycle structure — model
+identification, development, validation, deployment, monitoring,
+and decommissioning — that E-23 has applied to conventional models. OSFI Guideline B-10 on third-party risk
 management sits alongside E-23 the way SR 23-4 sits alongside SR
 11-7. OSFI additionally issued the Financial Industry Forum on AI
 principles (FIFAI EDGE — Explainability, Data, Governance, Ethics)
 which the head reads as the interpretive lens OSFI applies over the
 E-23 baseline.
-
-<!-- needs-research: verify the exact publication date and current
-version of OSFI Guideline E-23 as revised; the guideline was
-consulted on in 2023 and issued in updated form in 2024, with
-subsequent updates possible through 2025-2026. Confirm citation
-against osfi-bsif.gc.ca. -->
 
 For a UK bank, PRA Supervisory Statement SS1/23 on model risk
 management principles for banks (issued May 2023, effective May
@@ -237,13 +226,10 @@ the disparate-treatment guardrails, the documentation of feature
 selection and proxy elimination — with the fair-lending compliance
 function. The compliance function fronts the CFPB and DOJ
 engagement; the head is the technical author of the fair-lending
-record.
-
-<!-- needs-research: confirm current CFPB posture on adverse-action
-notice for algorithmic credit decisioning and any post-2023
-circulars, guidance, or supervisory highlights that extend Circular
-2022-03 and 2023-03. CFPB positioning has been subject to change
-through 2024-2026 depending on administration priorities. -->
+record. The CFPB's enforcement posture around algorithmic credit
+has shifted across administrations through 2024-2026; the head
+tracks current CFPB priorities alongside state-level fair-lending
+enforcement, which has partially filled the enforcement space.
 
 UDAAP overlay: the Consumer Financial Protection Act's UDAAP
 authority reaches AI-driven customer interactions — chatbots, robo-

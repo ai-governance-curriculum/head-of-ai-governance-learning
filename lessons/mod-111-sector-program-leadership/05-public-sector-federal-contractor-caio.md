@@ -34,12 +34,12 @@ Inspector General relations and congressional oversight — that
 public-sector leadership has to be designed around and that
 private-sector leadership does not.
 
-<!-- needs-research: verify that OMB Memoranda M-25-21 and M-25-22
-remain the current governing memoranda for federal AI use and
-acquisition, and identify any successor or amending memoranda
-issued since April 2025. Federal AI policy has been subject to
-significant change through 2025-2026 executive-branch actions;
-confirm against whitehouse.gov and cio.gov. -->
+OMB M-25-21 and M-25-22 were both issued on 3 April 2025 — M-25-21
+rescinding and replacing the prior administration's M-24-10 on
+federal AI use, and M-25-22 rescinding and replacing M-24-18 on AI
+acquisition — and remain the governing memoranda as of late 2026;
+the head tracks whitehouse.gov and cio.gov for any successor or
+amending memoranda.
 
 ## The federal AI governance architecture in one page
 
@@ -75,11 +75,10 @@ confirm against whitehouse.gov and cio.gov. -->
   Strategy consistent with the memorandum, publishes AI use-case
   inventory updates, and reports periodically to OMB on progress.
 
-<!-- needs-research: verify the specific reporting cadences and
-publication deadlines under M-25-21 and M-25-22 as they operate
-through 2025-2026. Agency compliance timelines were set relative to
-memorandum issuance; confirm current milestones against
-cio.gov/ai-in-government. -->
+The specific agency compliance timelines and publication cadences
+were set relative to the April 2025 issuance of the two memoranda;
+the head tracks cio.gov/ai-in-government for current milestones
+rather than relying on paraphrased deadlines.
 
 ## The Federal CAIO's day-to-day leadership shape
 

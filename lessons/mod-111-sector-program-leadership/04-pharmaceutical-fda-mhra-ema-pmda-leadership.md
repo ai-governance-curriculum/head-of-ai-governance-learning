@@ -57,12 +57,9 @@ introduces a risk-based framework — model influence, decision
 consequence — that FDA uses to calibrate the level of evidence it
 expects on an AI model used in a regulatory submission.
 
-<!-- needs-research: verify current status of FDA CDER's January
-2025 draft guidance Considerations for the Use of Artificial
-Intelligence to Support Regulatory Decision-Making for Drug and
-Biological Products; the guidance may have moved from draft to
-final since publication. Confirm against fda.gov guidance-documents
-search. -->
+As of late 2026 the January 2025 document remains in draft and has
+not yet been finalised; the head tracks the fda.gov guidance-
+documents listing for the final version.
 
 FDA CDER's Office of Study Integrity and Surveillance and the
 Bioresearch Monitoring (BIMO) programme have inspection authority
@@ -87,10 +84,10 @@ signals the CHMP's readiness to raise AI-specific questions in
 scientific advice, in marketing-authorisation review, and in post-
 authorisation inspection.
 
-<!-- needs-research: verify EMA reflection paper publication date
-(September 2024 based on public record) and any subsequent
-consultation outputs, follow-on guidance, or CHMP scientific advice
-outputs that extend the reflection paper. Confirm against ema.europa.eu. -->
+The reflection paper (EMA/CHMP/CVMP/83833/2023) was published on 30
+September 2024 and adopted by both the CHMP and the CVMP; the head
+tracks EMA's artificial-intelligence guidance page and subsequent
+CHMP scientific advice outputs as they extend the reflection paper.
 
 ### MHRA — AI as a Medical Device programme and the AI in Medicines regulatory sandbox (AI-Airlock)
 
@@ -107,9 +104,12 @@ framework post-Brexit while retaining independent supervisory
 authority. MHRA has issued statements on the use of AI in clinical
 trial applications and in pharmacovigilance.
 
-<!-- needs-research: verify MHRA AI-Airlock current status and any
-published sandbox outputs or lessons-learned reports that inform
-the head's engagement posture. Confirm against gov.uk/mhra. -->
+The AI-Airlock pilot phase (April 2024 – March 2025) completed with
+four of five candidates finishing the full pilot; MHRA published
+the AI Airlock Sandbox Pilot Programme Report in March 2025, and a
+Phase 2 cohort of seven candidates then ran from April 2025 through
+March 2026 and published its own programme report, which the head
+reads alongside the pilot report when engaging MHRA.
 
 ### PMDA — evolving guidance and the Sakigake designation environment
 
@@ -121,11 +121,15 @@ development. Japanese Ministry of Health, Labour and Welfare
 communications on AI in healthcare set the policy context PMDA
 operates within.
 
-<!-- needs-research: identify current PMDA and MHLW guidance
-specifically addressing AI in drug development, drug submission,
-and pharmacovigilance. PMDA has published on AI-enabled medical
-devices; identify AI-specific guidance touching medicinal products.
-Confirm against pmda.go.jp. -->
+PMDA established an Action Plan for the Use of AI in Operations on
+26 September 2025, appointed a Chief AI Officer, and in November
+2026 issued general principles on AI use in regulatory activities
+(covering human-centric principles, risk-based approach, data
+governance, and human oversight); MHLW accompanied this with
+implementation guidance for Chemistry, Manufacturing, and Controls.
+PMDA has not yet issued comprehensive AI-in-pharmaceutical guidance
+and continues to advance AI-related topics through individual
+consultations.
 
 ## Regulatory-submission leadership on AI-enabled clinical trials
 
@@ -201,10 +205,13 @@ The head's leadership on PV AI is threefold.
    coordinates with PV IT on the technical dimensions and with
    Regulatory Affairs on inspection readiness.
 
-<!-- needs-research: verify current CIOMS Working Group outputs on
-AI in pharmacovigilance and any AI-specific updates to ICH E2E, E2F,
-or E2D that the head's PV posture needs to reflect. Confirm against
-cioms.ch and ich.org. -->
+CIOMS Working Group XIV published its report Artificial
+Intelligence in Pharmacovigilance on 4 December 2025, organised
+around seven principles (risk-based approach, human oversight,
+validity and robustness, transparency, data privacy, fairness and
+equity, and governance and accountability); the head reads the
+CIOMS WG XIV report alongside the ICH E2 series as the methodological
+reference set.
 
 ## AI in GMP-regulated manufacturing
 
@@ -234,9 +241,11 @@ Qualified Person, in the EU sense, do). The head owns the AI-
 specific dimensions the QP and the head of Quality rely on when
 they certify batches or defend the process at inspection.
 
-<!-- needs-research: verify current GAMP 5 Second Edition status and
-any ISPE Guide updates specifically addressing AI/ML validation.
-Confirm against ispe.org. -->
+ISPE published GAMP 5 Second Edition in July 2022; its Appendix D11
+(AI/ML) frames an AI/ML-specific lifecycle across concept, project,
+and operational phases, and ISPE followed this in July 2025 with a
+standalone GAMP Guide: Artificial Intelligence that goes deeper on
+model lifecycle governance for AI-enabled computerised systems.
 
 ## Inspector engagement
 

@@ -24,17 +24,22 @@ Seoul Frontier AI Safety Commitments (May 2024) the lab has signed
 onto — and the lab's credibility depends on the visible integrity of
 that execution.
 
-<!-- needs-research: verify the current status and version of the
-Anthropic RSP, OpenAI Preparedness Framework, and Google DeepMind
-Frontier Safety Framework as of the current date; each has been
-revised at least once since initial publication. Confirm against
-anthropic.com, openai.com, and deepmind.google. -->
+Each framework has been revised multiple times since first
+publication: Anthropic's RSP is at version 3.0 (effective February
+2026), OpenAI's Preparedness Framework is at version 2 (April
+2025), and Google DeepMind's Frontier Safety Framework is at
+version 3.0 (April 2026); the head tracks anthropic.com,
+openai.com, and deepmind.google for subsequent revisions.
 
-<!-- needs-research: verify current White House Voluntary
-Commitments status (multiple companies signed in July 2023 and
-September 2023 rounds; subsequent policy has evolved) and Seoul
-Commitments status (signed at May 2024 AI Seoul Summit). Confirm
-against whitehouse.gov and gov.uk. -->
+Fifteen companies signed the White House Voluntary Commitments
+across the July 2023 and September 2023 rounds; although Executive
+Order 14110 was rescinded in January 2025, the voluntary
+commitments were separate company pledges and remain in effect as
+such. Sixteen companies signed the Frontier AI Safety Commitments
+at the AI Seoul Summit on 21 May 2024 (with further companies
+joining subsequently); the head reads both commitment sets as
+durable public commitments the lab operates against regardless of
+executive-order changes.
 
 ## Core concept — the RSP / Preparedness / FSF as the enterprise safety architecture
 
@@ -130,12 +135,14 @@ Preparedness team and Safety Advisory Group. DeepMind's FSF operates
 through governance structures inside the DeepMind and Google AI
 Principles framework.
 
-<!-- needs-research: verify the current named governance structures
-in each of Anthropic's RSP (Responsible Scaling Officer role and
-current version's governance structure), OpenAI's Preparedness
-Framework (Preparedness team, Safety Advisory Group, board's Safety
-and Security Committee), and Google DeepMind's FSF as of current
-publication versions. -->
+Anthropic's RSP v3.0 retains and expands the Responsible Scaling
+Officer role, with the CEO and RSO as the final-approval pair on
+risk-report and deployment determinations and with external review
+in defined cases; OpenAI's Preparedness Framework continues to
+operate through a Preparedness team and Safety Advisory Group,
+with the board's Safety and Security Committee at the apex;
+DeepMind's Frontier Safety Framework operates through governance
+structures inside the DeepMind and Google AI Principles framework.
 
 The head's operating role in this structure is either the executive
 running the body's day-to-day work, the executive presenting to the
@@ -181,9 +188,13 @@ specific technical substance of White House engagement. The policy
 function fronts the political-relationship channel; the head
 provides technical accuracy.
 
-<!-- needs-research: verify current White House organisational
-structure for AI policy (OSTP, NSC AI Policy Coordinator, or
-equivalent) given executive-branch changes through 2025-2026. -->
+As of late 2026, the White House AI policy architecture is led by
+the OSTP Director and the Special Advisor for AI and Crypto, with
+the National Security Advisor engaged on national-security
+dimensions; the head's technical counterparts shift with the
+specific policy track (AI Action Plan implementation, EO 14179
+implementation, or the subsequent National Policy Framework for
+Artificial Intelligence).
 
 ## US AISI and UK AISI evaluation-access negotiation
 
@@ -209,10 +220,14 @@ The head is inside the negotiation as the enterprise's technical
 counterpart. Legal fronts the contractual dimensions; the head
 fronts the technical and program-integration dimensions.
 
-<!-- needs-research: verify current organisational status, sponsoring
-department, and evaluation-access practice of the US AISI (at NIST)
-given administration changes post-EO 14179, and of the UK AISI
-including any renaming. Confirm against nist.gov/aisi and gov.uk. -->
+In June 2025 the US AI Safety Institute was renamed the Center for
+AI Standards and Innovation (CAISI), still operating within NIST
+with adjusted priorities positioning it as industry's primary US-
+government contact for testing and collaborative research; in
+February 2025 the UK AI Safety Institute was renamed the AI
+Security Institute. The head accordingly engages CAISI and the UK
+AI Security Institute (rather than their predecessor names) on
+pre-deployment evaluation access.
 
 ## Frontier Model Forum and industry-body chair roles
 

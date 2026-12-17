@@ -70,21 +70,17 @@ layers.
    External Consumer Data and Information Sources, Algorithms, and
    Predictive Models is the leading example; New York's Insurance
    Circular Letter No. 7 (2024) is the next; other states have
-   state-specific bulletins, guidance, or open rulemakings.
+   state-specific bulletins, guidance, or open rulemakings. As of
+   late 2026, roughly 29 US jurisdictions had adopted the NAIC AI
+   Model Bulletin; the head's inventory is a dated per-state view,
+   not a paraphrase, and tracks each state DOI's bulletin
+   publications and the NAIC Big Data and AI (H) Working Group
+   summaries as adoption continues to move.
 
-<!-- needs-research: maintain a current list of state DOIs that have
-adopted the NAIC AI Model Bulletin (in original or variant form),
-that have opened rulemakings extending the bulletin, or that have
-declined to act. Adoption is moving through 2025-2026 and the head's
-inventory needs a dated source per state, not a paraphrase. Verify
-against each state DOI's bulletin publications and the NAIC Big Data
-and AI (H) Working Group summaries. -->
-
-<!-- needs-research: verify the current effective status of Colorado
-Regulation 10-1-1 (originally effective November 14, 2023) and any
-subsequent amendments, including the extensions of scope beyond life
-insurance that were consulted through 2024-2025. Confirm against
-doi.colorado.gov. -->
+The original regulation took effect 14 November 2023; the amended
+Regulation 10-1-1, adopted in August 2025 with an effective date of
+15 October 2025, expands the framework beyond life insurers to
+private passenger auto and health benefit plan insurers.
 
 ## The three foundational instruments the head owns
 
@@ -129,13 +125,12 @@ head reads Regulation 10-1-1 as the current best-articulated state-
 level standard for what "unfair discrimination through algorithms"
 means operationally, and treats the framework as the maturity
 benchmark for the enterprise's AIS Program even in states that have
-not adopted an equivalent instrument.
-
-<!-- needs-research: verify the current scope of Colorado Regulation
-10-1-1 including whether it has been extended to lines of business
-beyond life insurance through 2024-2026 rulemaking. Confirm against
-doi.colorado.gov and Colorado Division of Insurance regulatory
-alerts. -->
+not adopted an equivalent instrument. Under the amendments adopted
+in August 2025 and effective 15 October 2025, the governance and
+risk-management framework reaches not only life insurers but also
+private passenger auto and health benefit plan insurers that use
+external consumer data and information sources, or algorithms and
+predictive models that use ECDIS, in any insurance practice.
 
 ### NYDFS Insurance Circular Letter No. 7 (2024)
 
@@ -197,11 +192,14 @@ both, understands what the actuary must certify to, and does not
 place the actuary in a position where certifying requires a
 representation the AI evidence does not support.
 
-<!-- needs-research: verify the current issued status of Actuarial
-Standards of Practice specifically addressing AI/ML models in
-insurance, including any updates to ASOP No. 56 (Modeling) or new
-ASOPs on algorithmic fairness. The ASB has active exposure drafts;
-confirm current status against actuarialstandardsboard.org. -->
+ASOP No. 56 (effective October 2020) is treated by the profession as
+covering AI/ML models, and the American Academy of Actuaries'
+September 2024 paper Actuarial Professionalism Considerations for
+Generative AI expressly confirms that generative AI is a model and
+that ASOP No. 56, together with ASOPs No. 23 and No. 41, applies;
+the ASB has not published a dedicated AI standard but the head
+tracks ASB and Academy publications as the standards framework
+evolves.
 
 ## Consumer-facing AI obligations in insurance
 

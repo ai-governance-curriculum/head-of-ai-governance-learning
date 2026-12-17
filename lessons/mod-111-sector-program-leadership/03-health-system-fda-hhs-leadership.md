@@ -89,14 +89,8 @@ and as the language the FDA reviewer will use in the review dialogue.
 FDA released the draft guidance on Marketing Submission
 Recommendations for a Predetermined Change Control Plan for
 Artificial Intelligence-Enabled Device Software Functions in April
-2023.
-
-<!-- needs-research: verify whether the FDA PCCP guidance for AI/ML-
-enabled device software functions has moved from draft to final
-status since April 2023, and update citation accordingly. The
-guidance-status change is exactly the kind of item the head's
-regulatory-change inventory must be current on. Confirm against
-fda.gov guidance-documents search. -->
+2023 and issued the final guidance on 3 December 2024, with the
+final version broadened from ML to all AI-enabled devices.
 
 A PCCP is a pre-authorised description of the changes an AI/ML-
 enabled device software function may make to itself post-market
@@ -234,12 +228,15 @@ analysis rests on. In a serious AI-triggered PHI event, the head
 also stands next to the CIO and CISO in the incident-response tier
 (see [[mod-110-incident-leadership]]).
 
-<!-- needs-research: identify current HHS OCR guidance specifically
-addressing AI systems processing PHI, including any updates to the
-OCR bulletin on online tracking technologies as it applies to AI-
-driven analytics, any post-2023 rulemaking on the HIPAA Security
-Rule's application to AI, and any resolution agreements with AI-
-specific facts. Confirm against hhs.gov/hipaa. -->
+HHS OCR issued a Notice of Proposed Rulemaking to update the HIPAA
+Security Rule on 27 December 2024 (published 6 January 2025) that
+expressly addresses electronic PHI maintained in AI training data,
+predictive models, and algorithm data, and directs regulated
+entities to incorporate AI tools into their risk analyses; the head
+tracks OCR's AI-specific guidance, Section 1557 nondiscrimination
+guidance applied to AI decision-support tools, and the post-2022
+OCR position on online tracking technologies as they apply to AI-
+driven analytics.
 
 ## State medical-AI regulation
 
@@ -256,11 +253,10 @@ generate written or verbal patient communications pertaining to
 patient clinical information to include specified disclaimers and
 directions.
 
-<!-- needs-research: verify effective dates and current implementing
-guidance for California SB 1120 and AB 3030; the statutes were
-signed in 2024 with staged effective dates through 2025-2026.
-Confirm against California Department of Managed Health Care and
-California Department of Insurance guidance. -->
+Both SB 1120 and AB 3030 took effect on 1 January 2025, with
+implementing guidance from the California Department of Managed
+Health Care and the California Department of Insurance operating
+alongside.
 
 New York's medical-AI provisions and Texas's medical-AI provisions
 are moving on parallel tracks. Other state legislatures have
@@ -291,11 +287,14 @@ to how the enterprise governs AI-driven clinical tools, how the
 enterprise trains staff on their use, and how the enterprise
 monitors for patient-safety implications.
 
-<!-- needs-research: identify the specific TJC and DNV Healthcare
-standards that most directly address AI-driven clinical decision
-support, including any AI-specific standards added through 2024-
-2026. TJC has been publishing on AI governance; confirm current
-standard citations against jointcommission.org. -->
+The Joint Commission, together with the Coalition for Health AI,
+released its Responsible Use of AI in Healthcare (RUAIH) guidance
+on 17 September 2025 (covering governance, data management, risk
+and bias, monitoring, and transparency) and launched a voluntary
+Responsible Use of AI in Healthcare certification on 1 June 2026;
+the head reads the RUAIH guidance alongside the DNV healthcare
+standards as the current accreditation-adjacent reference set for
+AI-driven clinical decision support.
 
 The head coordinates with the enterprise's accreditation-readiness
 lead (typically inside the CMO or CNO office) on the AI-specific
