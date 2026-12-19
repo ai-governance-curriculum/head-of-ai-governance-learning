@@ -185,13 +185,10 @@ frames.
 ### AI Incident Database (incidentdatabase.ai)
 
 The AI Incident Database — usually referred to as the AIID —
-is the crowdsourced catalogue of AI incidents originally
-sponsored by the Partnership on AI and maintained as a public
-open-source register.
-<!-- needs-research: verify current custodianship of the AIID
-(originally under Partnership on AI, may have changed hands
-or moved to an independent stewardship model), verify the
-current URL structure and record schema -->
+is the editor-resolved catalogue of AI incidents originally
+sponsored by the Partnership on AI (2020) and now maintained
+by the Responsible AI Collaborative as a public open-source
+register at incidentdatabase.ai.
 The catalogue's structure carries an incident record for each
 reported event, with a narrative description, source
 citations (news articles, academic papers, regulator filings,
@@ -282,21 +279,18 @@ computation the core-concept section refused.
 
 ### OECD.AI AI Incidents Monitor (oecd.ai/en/incidents)
 
-The OECD.AI AI Incidents Monitor sits inside the OECD.AI
-observatory as the OECD's structured surface for AI-related
-incidents. The monitor's methodology, taxonomy, and update
-cadence sit under the OECD Working Party on AI Governance's
-oversight.
-<!-- needs-research: verify OECD.AI monitor scope, current
-methodology (whether purely news-aggregation-driven or with
-editorial curation), taxonomy structure, and update cadence
--->
+The OECD.AI AI Incidents (and Hazards) Monitor sits inside
+the OECD.AI observatory as the OECD's structured surface for
+AI-related incidents. The monitor runs a daily pipeline that
+pulls AI-tagged events from a global news-event registry and
+uses LLM classification to sort each event as an AI incident,
+an AI hazard, or unrelated, with the OECD's own classification
+framework overlaid (sector, country, stakeholders affected,
+severity, harm type).
 The monitor's structure differs from the AIID. Where the AIID
-is a curated catalogue of individual incident records, the
-OECD monitor operates as an aggregation surface across news
-reporting worldwide, with the OECD's own taxonomy overlaid to
-sort incidents by AI system type, by affected sector, by
-geography, by harm type, and by trend.
+is an editor-resolved catalogue of individual incident records,
+the OECD monitor operates as a news-aggregation surface with
+automated classification at scale.
 
 What the head reads the OECD monitor for is two signals the
 AIID does not carry as cleanly.
@@ -363,18 +357,19 @@ rather than as a replacement for it.
 ### MIT AI Risk Repository (airisk.mit.edu)
 
 The MIT AI Risk Repository is the meta-taxonomy of AI risks
-compiled by the MIT CSAIL / FutureTech research programme
-from the academic literature. Where the AIID and the OECD
-monitor are incident registers — records of things that have
-happened — the MIT repository is a taxonomy — a structured
-enumeration of risk categories, cross-referenced against the
-academic papers that describe each.
-<!-- needs-research: verify current custodianship of the MIT
-AI Risk Repository (MIT CSAIL / FutureTech is the originating
-programme; verify current stewardship and any collaboration
-partners), verify the current version, the current taxonomy
-structure (number of top-level categories, number of leaf
-categories), and the current update cadence -->
+compiled by the MIT FutureTech research programme from the
+academic literature. Where the AIID and the OECD monitor are
+incident registers — records of things that have happened —
+the MIT repository is a taxonomy — a structured enumeration
+of risk categories, cross-referenced against the academic
+papers that describe each. The current (v5) Domain Taxonomy
+sorts risks into 7 top-level domains (discrimination and
+toxicity; privacy and security; misinformation; malicious
+actors and misuse; human-computer interaction; socioeconomic
+and environmental; AI system safety, failures, and
+limitations) and 24 subdomains, populated from a database of
+thousands of risks extracted from the published AI-risk
+framework literature.
 The repository's structure carries the taxonomy itself, the
 academic-source database that populates each taxonomy leaf,
 and (typically) a cross-reference to public incidents where
@@ -461,10 +456,11 @@ systems — the security-side taxonomy of attack techniques
 against AI, structured analogously to MITRE ATT&CK for
 enterprise IT. Alongside the technique taxonomy, ATLAS
 publishes case studies of real AI attacks, each mapped to the
-ATLAS technique(s) it exercised.
-<!-- needs-research: verify current ATLAS case-study
-publication cadence, current case-study count, and current
-technique-taxonomy version -->
+ATLAS technique(s) it exercised. The ATLAS knowledge base is
+refreshed on a rolling release cadence and has expanded
+substantially through 2026 as AI-attack reporting has grown,
+so the current tactic, technique, and case-study counts move
+quarter to quarter.
 
 What the head reads ATLAS case studies for is
 **security-flavoured incident calibration**. Where the AIID
@@ -522,17 +518,17 @@ The specific sources the head reads:
 - **EU data protection authority decisions** with an AI
   dimension. Where a Member State DPA has issued a fine, a
   binding decision, or a corrective measure against an
-  enterprise's AI system under GDPR (Articles 22, 24, 25,
-  32, 33, 34 among others), the decision text on the DPA's
-  own site is the primary record. The head reads the DPAs
-  with the most active AI enforcement postures (typically
-  France's CNIL, Italy's Garante, Ireland's DPC, and the
-  European Data Protection Board's guidance) as standing
+  enterprise's AI system under GDPR, the decision text on the
+  DPA's own site is the primary record. Article 22 (automated
+  individual decision-making, including profiling) has
+  anchored several high-profile AI-adjacent decisions in
+  recent cycles, alongside the lawfulness, data-minimisation,
+  security, and breach-notification articles (5, 6, 25, 32,
+  33, 34). The head reads the DPAs with the most active AI
+  enforcement postures (typically France's CNIL, Italy's
+  Garante, the Netherlands' AP, Ireland's DPC) alongside the
+  European Data Protection Board's own guidance as standing
   reading.
-  <!-- needs-research: verify current EDPB and Member State
-  DPA guidance on AI systems under GDPR, current fine
-  levels, and the specific articles most frequently cited in
-  AI-related decisions -->
 - **US federal enforcement actions.** The FTC has been the
   most visible US federal enforcer on AI matters — deceptive
   claims about AI capability, deceptive AI-generated

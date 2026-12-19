@@ -197,12 +197,9 @@ endorses it; either way the CEO decides in the meeting.
 **"Do we say anything publicly."** The head brings a
 recommendation composed with the CCO's holding-statement
 posture, per the coordination interface with Communications
-from [[mod-109-cross-enterprise-leadership]] chapter 05
-<!-- needs-research: verify mod-109 chapter number for CCO
-coordination interface --> and per the public-trust posture
+from [[mod-109-cross-enterprise-leadership]] chapter 10 and per the public-trust posture
 from [[mod-106-external-positioning-and-voluntary-codes]]
-chapter 03 <!-- needs-research: verify mod-106 chapter
-number for public-trust posture -->. The head does not
+chapter 03. The head does not
 draft the public statement in the meeting; the head names
 whether the enterprise's pre-agreed posture applies and
 whether the CCO should be activating the holding-statement
@@ -411,9 +408,7 @@ signal that the AI governance function is under-resourced
 for the class of risk the enterprise now knows it carries.
 The head has a rehearsed answer, composed with the CFO in
 peace time per the CFO coordination interface from
-[[mod-109-cross-enterprise-leadership]] chapter 03
-<!-- needs-research: verify mod-109 chapter number for CFO
-coordination interface -->. The answer is specific:
+[[mod-109-cross-enterprise-leadership]] chapter 07. The answer is specific:
 additional headcount at a named level with a named target
 start, additional external evaluator capacity through a
 named vendor, additional third-party assessment cadence on
@@ -421,8 +416,7 @@ a named surface, additional audit-committee-visible
 reporting cadence. The head does not invent the ask in the
 meeting; the ask is drawn from the multi-year hiring plan
 authored in [[mod-108-leading-the-governance-function]]
-chapter 02 <!-- needs-research: verify mod-108 chapter
-number for multi-year hiring plan --> and from the ROI
+chapter 02 and from the ROI
 modelling and cost-management discipline in
 [[mod-107-program-measurement-and-maturity]].
 
@@ -535,9 +529,7 @@ late — awareness was established on Monday, the two-day
 clock ran to Wednesday, and the filing arrived Friday —
 or where the filing was substantively incomplete against
 the seven-question filing-defence discipline from
-[[mod-104-regulator-engagement]] chapter 02
-<!-- needs-research: verify mod-104 chapter number for the
-seven-question filing-defence discipline -->. The
+[[mod-104-regulator-engagement]] chapter 02. The
 regulator will not open with the gap; the regulator will
 work through the filing content first. The head has to be
 prepared for the gap question when it arrives, usually
@@ -622,10 +614,8 @@ personal commitment to run it at depth.
 **"How do we know this will not happen again."** The head
 answers with the specific evidence the head will produce.
 The head names the exercise cadence — the incident-time
-filing rehearsal from Exercise 03 of
-[[mod-104-regulator-engagement]] <!-- needs-research:
-verify mod-104 exercise numbers and specifically that
-Exercise 03 is the incident-time filing rehearsal --> and
+filing rehearsal from Exercise 02 of
+[[mod-104-regulator-engagement]] and
 the cross-function incident coordination rehearsal from
 this module — that the enterprise runs on the [cadence];
 the head names the specific evidence artefact the head
@@ -652,9 +642,7 @@ below.
 
 The head does not over-explain. The over-explaining
 anti-pattern from [[mod-109-cross-enterprise-leadership]]
-chapter 06 <!-- needs-research: verify mod-109 chapter
-number for the over-explaining anti-pattern in GC
-coordination --> applies to the regulator conversation as
+chapter 06 applies to the regulator conversation as
 directly as it applies to the CEO conversation. Every
 additional sentence the head volunteers is a sentence the
 regulator can read as material to a broader inquiry. The
@@ -690,9 +678,7 @@ and GC on the legal characterisation, the head defers to
 GC on the call. GC either answers, defers, or asserts
 privilege explicitly per the engagement-versus-legal-
 opinion boundary from [[mod-104-regulator-engagement]]
-chapter 07 <!-- needs-research: verify mod-104 chapter
-number for the engagement-versus-legal-opinion boundary
--->. The head does not walk past privilege because the
+chapter 07. The head does not walk past privilege because the
 head wants to appear transparent; the appearance costs the
 enterprise substance.
 
@@ -949,9 +935,7 @@ spokesperson, not the enterprise's storyteller, not the
 enterprise's crisis-communications professional. Those
 roles belong to Communications, to the CEO, to the crisis-
 communications retainer the enterprise may engage under
-[[mod-109-cross-enterprise-leadership]] chapter 05
-<!-- needs-research: verify mod-109 chapter number for CCO
-coordination and crisis-communications retainer -->.
+[[mod-109-cross-enterprise-leadership]] chapter 10.
 
 The temptation, under public scrutiny, is for the head to
 compete on delivery — to attempt polish, to attempt
@@ -1169,12 +1153,9 @@ any of the four conversations.
   briefing rehearses against.
 - The **regulator engagement discipline** in
   [[mod-104-regulator-engagement]] carries the general
-  frame of every regulator conversation. Chapter 06 on
-  regulator meeting management and chapter 07 on the
-  engagement-versus-legal-opinion boundary
-  <!-- needs-research: verify mod-104 chapter numbers for
-  regulator meeting management and the engagement-
-  versus-legal-opinion boundary --> are the direct
+  frame of every regulator conversation. Chapter 05 on
+  the regulator-examination runbook and chapter 07 on the
+  engagement-versus-legal-opinion boundary are the direct
   parents of Conversation 3.
 - The **cross-enterprise coordination interfaces** in
   [[mod-109-cross-enterprise-leadership]] — particularly
@@ -1185,10 +1166,7 @@ any of the four conversations.
   Conversation 2) — are invoked without renegotiation
   under incident pressure.
 - The **team-facing difficult conversation discipline**
-  in [[mod-108-leading-the-governance-function]]
-  <!-- needs-research: verify mod-108 chapter number for
-  the difficult-conversation discipline the head runs
-  with the team --> is the peace-time analogue. The head
+  in [[mod-108-leading-the-governance-function]] chapter 07 is the peace-time analogue. The head
   who runs difficult conversations well with the AI
   governance team on peace-time cadence has practised
   the substantive-register discipline the incident-time

@@ -367,26 +367,26 @@ Where the enterprise chooses to share, the practical channels include:
 
 - **Partnership on AI** — the head's enterprise, where a member,
   contributes an anonymised lesson through the appropriate PAI working
-  group. <!-- needs-research: verify current PAI membership channels
-  and lesson-sharing mechanisms; verify against PAI's incident-sharing
-  guidance where published -->
+  group. PAI was the founding sponsor of the AI Incident Database but
+  the AIID is now maintained by the independent Responsible AI
+  Collaborative; the head's PAI-channel contributions are through PAI's
+  own working-group structure rather than via AIID submission.
 - **Frontier Model Forum** — where the enterprise is a member (the
-  Forum's membership is a bounded set of frontier developers), the
-  incident pattern is contributed through the Forum's information-
-  sharing channels. <!-- needs-research: verify current FMF membership
-  requirements and information-sharing mechanisms -->
-- **MLCommons AI Safety Working Group** — where the enterprise
-  participates in the working group's benchmarks and evaluations, the
-  incident may inform a new evaluation category or benchmark
-  contribution. <!-- needs-research: verify MLCommons AI Safety WG
-  current scope and contribution channels -->
+  Forum's membership is a bounded set of frontier developers —
+  currently Amazon, Anthropic, Google, Meta, Microsoft, and OpenAI),
+  the incident pattern is contributed through the Forum's
+  information-sharing agreement, which covers vulnerabilities,
+  threats, and capabilities of concern unique to frontier AI.
+- **MLCommons AI Risk & Reliability Working Group** (formerly the
+  AI Safety Working Group) — where the enterprise participates in
+  the working group's benchmarks and evaluations (AILuminate Safety,
+  AILuminate Jailbreak), the incident may inform a new evaluation
+  category or benchmark contribution.
 - **Sector ISAC where an AI-specific channel exists** — the financial-
-  services ISAC (FS-ISAC), the health-ISAC (H-ISAC), and other sector
-  ISACs increasingly operate AI-specific working groups or channels.
-  Where the sector has one, the ISAC channel is the natural route for
-  operational-security-adjacent AI incidents. <!-- needs-research:
-  verify which sector ISACs currently operate AI-specific channels and
-  their contribution norms -->
+  services ISAC operates an AI Risk Working Group, the health-ISAC
+  operates an AI Working Group, and other sector ISACs operate
+  analogous working groups. Where the sector has one, the ISAC channel
+  is the natural route for operational-security-adjacent AI incidents.
 - **Regulator-hosted sharing forums** — some regulators operate
   voluntary information-sharing forums (AI safety institutes, sandbox
   cohorts, sector supervisor working groups). Contribution here often

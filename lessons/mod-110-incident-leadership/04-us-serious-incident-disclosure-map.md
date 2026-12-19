@@ -608,10 +608,7 @@ activity run by the head and reviewed by GC, the Chief
 Privacy Officer, the CISO, the CRO, and the audit
 committee. The audit committee sees the map's structure and
 revision history at the standing cadence per
-[[mod-103-board-and-audit-committee-reporting]]
-<!-- needs-research: verify the mod-103 cluster that covers
-the audit committee's line of sight on the disclosure-map
-artefact -->. The audit committee does not review each
+[[mod-103-board-and-audit-committee-reporting]]. The audit committee does not review each
 row's substantive content, but it reads the artefact's
 existence, its currency, and the head's ownership of it as
 an audit-committee-visible control.
@@ -760,26 +757,20 @@ incident. The head reads both in the incident record.
 ## Composition with adjacent modules
 
 - The **CxO-adjacency map** in
-  [[mod-101-role-scope-and-leadership-shape]] chapter 06
-  <!-- needs-research: verify mod-101 chapter number for the
-  CxO-adjacency map --> records the disclosure map's
+  [[mod-101-role-scope-and-leadership-shape]] chapter 06 records the disclosure map's
   existence, its owner (the head), and the peer-function
   interfaces the map's rows depend on (Chief Privacy
   Officer, securities counsel, Regulatory Affairs for FDA-
   facing work, state-insurance-compliance, CHRO, CRO, MRM
   function).
 - The **AIMS inventory** in
-  [[mod-102-running-the-program]] chapter 06
-  <!-- needs-research: verify mod-102 chapter number for the
-  AIMS inventory --> is the reference the head reads to
+  [[mod-102-running-the-program]] chapter 06 is the reference the head reads to
   determine which disclosure-map surfaces the enterprise's
   actual AI portfolio plausibly triggers. Applicability is
   a function of the inventory; when the inventory changes,
   the map changes.
 - The **board / audit-committee reporting cadence** in
-  [[mod-103-board-and-audit-committee-reporting]] cluster 3
-  <!-- needs-research: verify mod-103 cluster number for the
-  incident-and-near-miss cluster --> is where the map's
+  [[mod-103-board-and-audit-committee-reporting]] cluster 3 is where the map's
   existence, its refresh status, and each acute-incident-
   time activation of it become board-visible artefacts.
 - The **regulator-engagement discipline** in
@@ -795,9 +786,7 @@ incident. The head reads both in the incident record.
   guidance, and new supervisory expectations are picked up
   into the map.
 - The **GC coordination chapter** in
-  [[mod-109-cross-enterprise-leadership]] chapter 06
-  <!-- needs-research: verify mod-109 chapter number for GC
-  coordination --> is the parent for the head-GC interface
+  [[mod-109-cross-enterprise-leadership]] chapter 06 is the parent for the head-GC interface
   the disclosure map operationalises. The head does not
   interpret statutes; GC does. The map is the head's
   artefact that lets GC's incident-time interpretation work
